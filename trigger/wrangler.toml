@@ -1,0 +1,21 @@
+# The clock for the snow check: see src/index.js for why it exists.
+#
+#   npx wrangler deploy --config trigger/wrangler.toml
+#   npx wrangler secret put GITHUB_TOKEN --config trigger/wrangler.toml
+
+name = "snowd-trigger"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Scheduled only: no public address, so nothing on the internet can reach it.
+workers_dev = false
+preview_urls = false
+
+[triggers]
+# Hourly, UTC. Away from :00, when everyone's jobs fire, and from :23, the
+# workflow's own fallback schedule.
+crons = ["7 * * * *"]
+
+# Keep logs, so a refused dispatch can be read after the fact.
+[observability]
+enabled = true

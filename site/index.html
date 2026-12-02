@@ -1184,10 +1184,12 @@ function lastChecked(){
   return {t: inferred, known: !!known};
 }
 
-/** Checks are scheduled hourly but GitHub runs them late and skips some. Past
- *  this many hours without one, say so rather than let old numbers pass as
- *  current. */
-var LATE_HOURS = 6;
+/** Checks run hourly, started by the trigger in trigger/. Past this many hours
+ *  without one, something has stopped — most likely that trigger's token has
+ *  expired, leaving only GitHub's own schedule, which manages about three
+ *  checks a day. Say so rather than let old numbers pass as current; this
+ *  flag is also the only alarm the trigger has. */
+var LATE_HOURS = 3;
 
 function setSub(){
   var rep = D.resorts.filter(function(r){ return reporting(r.id); }).length;
@@ -1201,7 +1203,7 @@ function setSub(){
     var late = daysAgo(chk.t) * 24 > LATE_HOURS;
     html += ' · <span'+(late ? ' class="stale"' : '')+' title="'+esc(
         (chk.known ? "Resorts last checked " : "Newest data fetched ") + fullTime(chk.t) + ". " +
-        "Checks are scheduled hourly, but they run late and some get skipped." +
+        "Checks run about once an hour." +
         (late ? " This one is overdue, so the resorts may have posted since." : ""))+'">'+
       (chk.known ? "last checked " : "last new data ") + esc(clock(chk.t)) +
       " (" + ago(chk.t) + ")</span>";
