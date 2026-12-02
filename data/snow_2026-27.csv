@@ -960,3 +960,8 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-02T21:07:15Z,2026-27,stevens-pass,2026-12-02T21:46:00Z,"Updated December 02, 2026 at 1:46 PM PST",20.0,50.0,23.0,58.0,0.0,0.0,0.0,0.0,8.0,20.0,17.0,43.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-02T21:07:15Z,2026-27,stowe,2026-12-02T20:18:00Z,"Updated December 02, 2026 at 3:18 PM EST",12.0,30.0,14.0,35.0,0.0,0.0,0.0,0.0,1.0,2.0,7.0,17.0,Variable,false,85,"in,cm",,,,,,
 2026-12-02T22:07:15Z,2026-27,stevens-pass,2026-12-02T21:46:00Z,"Updated December 02, 2026 at 1:46 PM PST",20.0,50.0,23.0,58.0,1.0,2.0,1.0,2.0,9.0,22.0,18.0,45.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-02T23:07:15Z,2026-27,heavenly,2026-12-02T15:21:00Z,"Updated December 02, 2026 at 7:21 AM PST",19.0,48.0,54.0,137.0,4.0,10.0,4.0,10.0,4.0,10.0,5.0,12.0,Early Season,false,50,"in,cm",,,,,,
+2026-12-02T23:07:15Z,2026-27,kitzsteinhorn,2026-12-02T23:00:00Z,"Dec 03, 2026",23.6,60.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-02T23:07:15Z,2026-27,rusutsu,2026-12-02T22:29:00Z,03/12/2026(Thu.) 7:29,9.8,25.0,13.0,33.0,,,1.2,3.0,,,,,Icy Road,false,,cm,,,,,,
+2026-12-02T23:07:15Z,2026-27,schweitzer,2026-12-02T22:50:37Z,2026-12-02T14:50:37-0800,8.0,20.0,20.0,51.0,0.0,0.0,1.0,3.0,1.0,3.0,7.0,18.0,Machine Made,false,,"in,cm",base,2,10,1,92,0
+2026-12-02T23:07:15Z,2026-27,whistler-blackcomb,2026-12-02T22:01:00Z,"Updated December 02, 2026 at 2:01 PM PST",38.0,97.0,58.0,147.0,0.0,0.0,0.0,0.0,3.0,10.0,20.0,51.0,Snow Groomed,false,80,"in,cm",,,,,,
