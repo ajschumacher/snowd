@@ -1,6 +1,6 @@
 # snowd — an Epic + Ikon snow tracker
 
-Checks the Epic Pass and Ikon Pass resorts' snow reports a few times a day,
+Checks the Epic Pass and Ikon Pass resorts' snow reports once an hour,
 keeps the numbers in a CSV, and draws them on a map.
 
 **Live site: <https://planspace.org/snowd/>**
@@ -19,7 +19,7 @@ at. So this writes the numbers down each day. That's really all it is.
 
 A note up front: **the resorts do the actual work here.** They measure the
 snow, they publish it for free, and none of them owe anybody an API. This just
-reads the same pages you'd read, a few times a day, and saves what they said.
+reads the same pages you'd read, once an hour, and saves what they said.
 If a number looks off, it's far more likely that this got it wrong than that
 the resort did.
 
@@ -139,8 +139,8 @@ with `≈` — switch the toggle and Fernie's `≈3.9in` turns back into its own
 
 Fetching is a plain HTTP GET with an honest `User-Agent` that says what this is
 and links to the repo. Every path used is allowed by the site's `robots.txt`.
-It runs a few times a day, not continuously, and a run that finds nothing new
-writes nothing. If you fork this, please keep it that way — these are small
+It runs once an hour — one page view per resort, not a crawl — and a run that
+finds nothing new writes nothing. If you fork this, please keep it that way — these are small
 operations putting data out for free.
 
 ## Coverage
@@ -262,23 +262,55 @@ stale numbers without saying so — and this site goes out with
 
 ### Keeping it updated
 
-`.github/workflows/update.yml` is scheduled every hour, commits any new rows,
-and redeploys the site.
+`.github/workflows/update.yml` fetches, commits any new rows and redeploys the
+site. It runs every hour, and what starts it is **not** GitHub's scheduler but
+a small Cloudflare Worker in `trigger/`, which asks GitHub to run the workflow
+(`workflow_dispatch`).
 
-It doesn't actually run every hour, and isn't expected to. GitHub queues
-scheduled workflows on a shared pool, starts them late and drops them when
-things are busy. Scheduled every three hours, 15 of 37 slots fired over the
-first five days, up to three hours late, with gaps as long as 13 hours — a
-morning report could sit unread until mid-afternoon. That's fair enough for
-free compute, but it can't be fixed from inside the workflow, so there are
-simply more slots: hourly, in the hope of a real check every three or four
-hours. Nothing here depends on punctuality: same resort, same day, same
-numbers is the same row, so a run that finds nothing writes nothing, and
-missing a day just leaves a small gap in the chart.
+That detour exists because GitHub doesn't keep a schedule. It queues scheduled
+workflows on a shared pool and starts them when it gets round to it. Asked for
+a run every three hours it started about three a day; asked for one every hour
+it still started about three a day — 64 of 526 hourly slots over three weeks,
+a median 7.8 hours apart, never less than four, and once nearly nineteen.
+Every run that did start succeeded, so nothing was failing; they just weren't
+being started. That's fair enough for free compute, but it can't be fixed from
+inside the workflow. A run asked for through the API, on the other hand,
+starts within a second or two.
 
-Since the schedule is a hope rather than a promise, the page says when it last
-actually checked — "last checked 10:04 AM (12m ago)" — and flags it once that's
-more than six hours back. That time comes from `site/status.js`, which the
+So the Worker is only a clock: once an hour it sends one request. It fetches
+no snow data and keeps no state. The workflow's own `schedule:` is still
+there as a fallback, so if the Worker stops, checks drop to a few a day
+instead of none. Nothing here depends on punctuality either way: same resort,
+same day, same numbers is the same row, so a run that finds nothing writes
+nothing, and missing a day just leaves a small gap in the chart.
+
+**Setting the trigger up** takes a GitHub token and a Cloudflare account (the
+free plan is plenty):
+
+1. Create a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new)
+   limited to this one repository, with the repository permission **Actions:
+   Read and write** and nothing else. That is all starting a workflow needs.
+   Note its expiry date: when it lapses the Worker's requests are refused.
+2. Deploy the Worker and give it the token as a secret named `GITHUB_TOKEN`.
+   With Node installed:
+
+   ```
+   npx wrangler deploy --config trigger/wrangler.toml
+   npx wrangler secret put GITHUB_TOKEN --config trigger/wrangler.toml
+   ```
+
+   Or in the Cloudflare dashboard, without installing anything: create a
+   Worker named `snowd-trigger`, paste in `trigger/src/index.js`, add
+   `GITHUB_TOKEN` under Settings → Variables and Secrets (type *Secret*), and
+   add the cron `7 * * * *` under Settings → Triggers → Cron Triggers.
+
+A refused request shows as a failed invocation under the Worker's Settings →
+Trigger Events, with GitHub's answer in the log. Runs it started appear in the
+repository's Actions tab as `workflow_dispatch`.
+
+The page says when it last actually checked — "last checked 10:04 AM (12m
+ago)" — and flags it once that's more than three hours back, which is also how
+a stopped trigger gets noticed. That time comes from `site/status.js`, which the
 fetch writes on every run and which is deliberately **not committed**: it
 changes every run, and a run that finds nothing new is supposed to commit
 nothing. The workflow packages the site from the fetch job's own working tree,
@@ -443,6 +475,7 @@ scripts/   snowd.py (library + adapters), fetch.py (CLI), build_site_data.py
            test_snowd.py (offline self-checks), check_live.py (live checks)
 site/      index.html (viewer), data.js (generated)
            status.js (last-checked stamp, written by each fetch, gitignored)
+trigger/   the Cloudflare Worker that starts the workflow each hour
 tests/     fixtures/ — a saved response per adapter, so the parsers can be
            tested against real markup without hitting the network
 ```

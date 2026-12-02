@@ -2,15 +2,17 @@ name: Update snow data and deploy site
 
 on:
   schedule:
-    # Every hour, at an uncommon minute — in the hope of a real check every
-    # three or four.
+    # A fallback, not the clock. The clock is the Cloudflare Worker in
+    # trigger/, which starts this workflow through workflow_dispatch every
+    # hour.
     #
-    # GitHub queues scheduled workflows on a shared pool, starts them late and
-    # drops them under load. At "23 */3" (eight slots a day), 15 of 37 slots
-    # fired over this repo's first five days, anywhere from 16 minutes to
-    # nearly 3 hours late, leaving gaps of up to 13 hours — long enough to
-    # miss a morning report until the afternoon. The slots can't be made
-    # reliable from in here, so there are more of them.
+    # GitHub doesn't keep this schedule. Asked for eight slots a day ("23 */3")
+    # it started about three; asked for twenty-four it still started about
+    # three — 64 of 526 over three weeks, a median 7.8 hours apart, never less
+    # than four, and once nearly nineteen. Every run that started succeeded.
+    # It can't be fixed from in here, which is why the trigger lives elsewhere.
+    # This stays so that a broken trigger (an expired token, say) degrades to
+    # a few checks a day instead of none.
     #
     # Extra runs cost nothing: a report with the same numbers on the same day
     # is the same row, so a run with nothing new writes nothing and commits
