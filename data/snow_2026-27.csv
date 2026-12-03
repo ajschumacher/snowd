@@ -977,3 +977,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-03T04:07:12Z,2026-27,soelden,,,31.9,81.0,,,,,,,,,,,,true,,cm,,25,31,,,
 2026-12-03T05:07:12Z,2026-27,soelden,,,32.3,82.0,,,,,,,,,,,,true,,cm,,25,31,,,
 2026-12-03T08:07:14Z,2026-27,soelden,,,31.9,81.0,,,,,,,,,,,,true,,cm,,25,31,,,
+2026-12-03T10:07:20Z,2026-27,stevens-pass,2026-12-02T21:46:00Z,"Updated December 02, 2026 at 1:46 PM PST",20.0,50.0,23.0,58.0,0.0,0.0,1.0,2.0,5.0,12.0,18.0,45.0,Early Season,false,44,"in,cm",,,,,,
