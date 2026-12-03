@@ -971,3 +971,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-03T00:07:13Z,2026-27,telluride,,"December 2, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
 2026-12-03T02:07:16Z,2026-27,kirkwood,2026-12-02T13:47:00Z,"Updated December 02, 2026 at 5:47 AM PST",29.0,73.0,80.0,203.0,0.0,0.0,1.0,2.0,2.0,5.0,4.0,10.0,Variable,false,52,"in,cm",,,,,,
 2026-12-03T02:07:16Z,2026-27,nakiska,2026-12-03T01:47:00Z,"DECEMBER 2, 2026 | 7:47pm",14.6,37.0,20.9,53.0,0.4,1.0,0.4,1.0,1.2,3.0,2.0,5.0,Machine Groomed,true,,cm,,4,,9,,8
+2026-12-03T03:07:13Z,2026-27,northstar,2026-12-02T14:15:00Z,"Updated December 02, 2026 at 6:15 AM PST",29.0,73.0,72.0,182.0,0.0,0.0,2.0,5.0,4.0,10.0,6.0,15.0,Variable,true,51,"in,cm",,,,,,
+2026-12-03T03:07:13Z,2026-27,soelden,,,32.3,82.0,,,,,,,,,,,,true,,cm,,25,31,,,
