@@ -1016,3 +1016,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-03T16:07:24Z,2026-27,soelden,,,32.3,82.0,,,,,,,,,,,,true,,cm,,25,31,,,
 2026-12-03T16:07:24Z,2026-27,stevens-pass,2026-12-03T15:28:00Z,"Updated December 03, 2026 at 7:28 AM PST",21.0,53.0,24.0,61.0,1.0,2.0,2.0,5.0,6.0,15.0,10.0,25.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-03T17:07:27Z,2026-27,arapahoe-basin,2026-12-03T16:10:34Z,2026-12-03T09:10:34-0700,18.0,46.0,31.0,77.0,4.0,10.0,4.0,10.0,4.0,10.0,20.0,51.0,Machine Groomed,false,,"in,cm",mid,4,9,4,147,4
+2026-12-03T18:07:12Z,2026-27,palisades-tahoe,2026-12-03T18:02:52Z,2026-12-03T10:02:52-0800,27.0,69.0,75.0,191.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,10.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,14,39,95,296,24
+2026-12-03T18:07:12Z,2026-27,soelden,,,32.7,83.0,,,,,,,,,,,,true,,cm,,25,31,,,
