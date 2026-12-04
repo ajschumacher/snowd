@@ -1027,7 +1027,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-03T23:07:15Z,2026-27,rusutsu,2026-12-03T22:49:00Z,04/12/2026(Fri.) 7:49,11.8,30.0,26.8,68.0,,,13.8,35.0,,,,,Dry Snow,false,,cm,,,,,,
 2026-12-03T23:07:15Z,2026-27,whistler-blackcomb,2026-12-03T22:01:00Z,"Updated December 03, 2026 at 2:01 PM PST",41.0,106.0,62.0,158.0,4.0,11.0,4.0,11.0,4.0,11.0,11.0,29.0,Variable,false,80,"in,cm",,,,,,
 2026-12-04T00:07:18Z,2026-27,beaver-creek,2026-12-03T12:39:00Z,"Updated December 03, 2026 at 5:39 AM MST",18.0,45.0,39.0,99.0,5.0,12.0,9.0,22.0,9.0,22.0,12.0,30.0,Powder,false,2,"in,cm",,,,,,
-2026-12-04T00:07:18Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,30,,,,
+2026-12-04T00:07:18Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,41,,,,
 2026-12-04T00:07:18Z,2026-27,soelden,,,32.3,82.0,,,,,,,,,,,,true,,cm,,25,31,,,
 2026-12-04T00:07:18Z,2026-27,telluride,,"December 3, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
 2026-12-04T01:07:20Z,2026-27,beaver-creek,2026-12-03T12:39:00Z,"Updated December 03, 2026 at 5:39 AM MST",18.0,45.0,39.0,99.0,0.0,0.0,9.0,22.0,9.0,22.0,12.0,30.0,Powder,false,2,"in,cm",,,,,,
