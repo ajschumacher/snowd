@@ -424,6 +424,17 @@ duplicate of the first and the superseded 31 stood as the latest. The one
 exception is a report dated before the latest row's day turning up again — a
 cache serving yesterday's page — which is not news.
 
+"Same numbers" has one tolerance. Sölden publishes a live sensor rather than a
+report: no publish stamp, and a depth that wobbles 81, 82, 81, 82, 83, 82 from
+hour to hour. Checked hourly that was nine rows on a day the snow did nothing.
+So where neither row has a publish stamp, a depth within 2 cm of the day's
+stored reading, with every other figure unchanged, is the same row. The stored
+depth stays as first read, so a slow drift still becomes a row once it has
+gone more than 2 cm; a snowfall figure moving alongside is always a new row;
+and tomorrow's first reading is a new row whatever it says. A resort that
+publishes a report gets no tolerance — it means the number it published — and
+an inch is more than 2 cm, so inch-reporting sources are unaffected.
+
 Forecast rows are keyed on resort + target date + fetch date. A re-fetch on the
 same day replaces that day's row only if the forecast actually moved, compared
 on the forecast's own fields and ignoring `observed_at`. Without that, every
