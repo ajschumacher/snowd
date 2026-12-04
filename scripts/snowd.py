@@ -1203,15 +1203,55 @@ def _identity_day(row: dict) -> str:
     return _snow_identity(row)[1]
 
 
+#: How far a live depth reading may sit from the day's stored one and still be
+#: the same observation. Sölden publishes a sensor, not a report: no publish
+#: stamp, and a depth that wobbles 81, 82, 81, 82, 83, 82 from hour to hour.
+#: Checked three times a day that was two or three rows; checked hourly it was
+#: nine, on a day the snow did nothing. More than this is a new row; so is
+#: tomorrow's first reading, whatever it says.
+DEPTH_DEADBAND_CM = 2.0
+
+_DEPTH_COLUMNS = ("base_depth_in", "base_depth_cm")
+
+
+def _depth_cm(row: dict) -> float | None:
+    cm = _as_number(_cell(row, "base_depth_cm"))
+    if cm is not None:
+        return cm
+    inches = _as_number(_cell(row, "base_depth_in"))
+    return None if inches is None else inches * 2.54
+
+
+def _depth_jitter(prior: dict, row: dict) -> bool:
+    """True if `row` is the stored `prior` again, give or take sensor noise.
+
+    Only for live readings — neither row carries a publish stamp — on the same
+    day, with every other measurement identical. A resort that publishes a
+    report means the number it published, and a snowfall figure changing
+    alongside the depth is news however small the depth change is.
+    """
+    if _cell(prior, "report_updated_utc").strip() or _cell(row, "report_updated_utc").strip():
+        return False
+    if prior["resort_id"] != row["resort_id"] or _identity_day(prior) != _identity_day(row):
+        return False
+    for c in SNOW_COLUMNS:
+        if c.endswith(("_in", "_cm")) and c not in _DEPTH_COLUMNS and _cell(prior, c) != _cell(row, c):
+            return False
+    a, b = _depth_cm(prior), _depth_cm(row)
+    return a is not None and b is not None and abs(a - b) <= DEPTH_DEADBAND_CM + 1e-9
+
+
 def merge_snow(existing: list[dict], rows: list[dict]) -> tuple[list[dict], int, int]:
     """Fold freshly fetched rows into a season's rows: (merged, added, updated).
 
     Each new row is weighed against that resort's *latest* row, not against
     everything ever seen:
 
-    - Same observation (see `_snow_identity`) as the latest row: no new row,
-      but the lifts, trails and conditions on the stored one are brought up to
-      date. They used to be frozen at the day's first sighting — usually a
+    - Same observation as the latest row (see `_snow_identity`; a live depth
+      reading within `DEPTH_DEADBAND_CM` of it counts, see `_depth_jitter`): no
+      new row, but the lifts, trails and conditions on the stored one are
+      brought up to date. The stored depth stays as first read, so a slow
+      drift still becomes a row once it has gone further than the deadband. They used to be frozen at the day's first sighting — usually a
       fetch before dawn, before anything had opened — so a resort that started
       its lifts at nine showed none turning until the next day. The open
       counts keep their high-water mark (see `PEAK_COLUMNS`).
@@ -1240,7 +1280,7 @@ def merge_snow(existing: list[dict], rows: list[dict]) -> tuple[list[dict], int,
     for r in rows:
         ident = _snow_identity(r)
         prior = latest.get(r["resort_id"])
-        if prior is not None and _snow_identity(prior) == ident:
+        if prior is not None and (_snow_identity(prior) == ident or _depth_jitter(prior, r)):
             changed = False
             for c in STATUS_COLUMNS:
                 new, old = _cell(r, c), _cell(prior, c)

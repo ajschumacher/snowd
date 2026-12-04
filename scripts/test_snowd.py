@@ -586,6 +586,54 @@ def t_merge_snow():
     check("each resort is weighed against its own latest row", (len(rows), added), (5, 1))
 
 
+def t_depth_deadband():
+    """A live sensor wobbling a centimetre is not a string of observations."""
+    def live(t, cm, **kw):
+        return dict({"resort_id": "soelden", "report_updated_utc": "", "observed_at": t,
+                     "base_depth_cm": float(cm), "base_depth_in": round(cm / 2.54, 1),
+                     "lifts_open": 25, "lifts_total": 31}, **kw)
+
+    rows, added, _ = snowd.merge_snow([], [live("2026-12-03T00:07:00Z", 81)])
+    # The readings Sölden actually gave on 3 December, hour by hour.
+    for hour, cm in ((3, 82), (4, 81), (5, 82), (8, 81), (14, 82), (15, 83), (16, 82), (18, 83)):
+        rows, a, u = snowd.merge_snow(rows, [live(f"2026-12-03T{hour:02d}:07:00Z", cm)])
+        added += a
+    check("a day of one-centimetre wobble is one row", (len(rows), added), (1, 1))
+    check("...which keeps the reading it was made with", rows[0]["base_depth_cm"], 81.0)
+
+    rows, added, updated = snowd.merge_snow(rows, [live("2026-12-03T19:07:00Z", 82, lifts_open=27)])
+    check("...and still takes a lift opening", (added, updated, rows[0]["lifts_open"]), (0, 1, "27"))
+
+    rows, added, _ = snowd.merge_snow(rows, [live("2026-12-03T20:07:00Z", 84)])
+    check("more than two centimetres from the stored reading is a new row",
+          (len(rows), added), (2, 1))
+    rows, added, _ = snowd.merge_snow(rows, [live("2026-12-03T21:07:00Z", 82)])
+    check("...and the deadband then sits around that one", (len(rows), added), (2, 0))
+
+    rows, added, _ = snowd.merge_snow(rows, [live("2026-12-04T00:07:00Z", 83)])
+    check("tomorrow's first reading is a new row however close", (len(rows), added), (3, 1))
+
+    # Snowfall moving alongside the depth is news, however small the depth change.
+    rows, added, _ = snowd.merge_snow(rows, [live("2026-12-04T01:07:00Z", 84, snow_24h_cm=1.0)])
+    check("a changed snowfall figure is never jitter", (len(rows), added), (4, 1))
+
+    # A resort that publishes a report means the number it published.
+    def report(t, inches):
+        return {"resort_id": "vail", "report_updated_utc": t, "observed_at": t,
+                "base_depth_in": float(inches), "base_depth_cm": round(inches * 2.54)}
+    rows, _, _ = snowd.merge_snow([], [report("2026-12-03T12:00:00Z", 18)])
+    rows, added, _ = snowd.merge_snow(rows, [dict(report("2026-12-03T15:00:00Z", 18), base_depth_cm=47)])
+    check("a stamped report gets no deadband", (len(rows), added), (2, 1))
+
+    # An inch is more than two centimetres, so inch-native live readings still step.
+    tell = {"resort_id": "telluride", "report_updated_utc": "", "observed_at": "2026-12-03T00:07:00Z",
+            "base_depth_in": 20.0, "base_depth_cm": 50.8}
+    rows, _, _ = snowd.merge_snow([], [tell])
+    rows, added, _ = snowd.merge_snow(rows, [dict(tell, observed_at="2026-12-03T05:07:00Z",
+                                                   base_depth_in=21.0, base_depth_cm=53.3)])
+    check("a one-inch step on a live reading is a new row", (len(rows), added), (2, 1))
+
+
 # ---------------------------------------------------------------- forecast churn
 def t_forecast_payload():
     """A re-fetch must not rewrite a forecast row that has not actually moved.
@@ -712,7 +760,7 @@ def main() -> int:
     for fn in (t_seasons, t_timestamps, t_numbers, t_extraction,
                t_parse_page, t_units, t_text, t_rcr, t_telluride,
                t_rusutsu, t_kitzsteinhorn, t_arlberg, t_soelden, t_mtn_powder,
-               t_dedup, t_merge_snow, t_forecast_payload, t_forecast_jitter, t_latest_forecast, t_registry):
+               t_dedup, t_merge_snow, t_depth_deadband, t_forecast_payload, t_forecast_jitter, t_latest_forecast, t_registry):
         fn()
     if FAILED:
         print(f"FAILED ({len(FAILED)}):")
