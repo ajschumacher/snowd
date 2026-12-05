@@ -1117,3 +1117,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-05T03:07:12Z,2026-27,northstar,2026-12-04T14:28:00Z,"Updated December 04, 2026 at 6:28 AM PST",34.0,86.0,79.0,200.0,0.0,0.0,7.0,17.0,7.0,17.0,13.0,33.0,Variable,true,51,"in,cm",,,,,,
 2026-12-05T04:07:11Z,2026-27,stevens-pass,2026-12-05T00:17:00Z,"Updated December 04, 2026 at 4:17 PM PST",24.0,61.0,27.0,68.0,0.0,0.0,1.0,2.0,4.0,10.0,13.0,33.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-05T04:07:11Z,2026-27,whistler-blackcomb,2026-12-04T22:14:00Z,"Updated December 04, 2026 at 2:14 PM PST",41.0,105.0,62.0,159.0,0.0,0.0,0.0,1.0,4.0,12.0,10.0,27.0,Variable,false,80,"in,cm",,,,,,
+2026-12-05T05:07:12Z,2026-27,nakiska,2026-12-05T05:06:00Z,"DECEMBER 4, 2026 | 11:06pm",15.4,39.0,21.7,55.0,0.0,0.0,0.0,0.0,0.8,2.0,2.8,7.0,Machine Groomed,true,,cm,,3,,10,,8
