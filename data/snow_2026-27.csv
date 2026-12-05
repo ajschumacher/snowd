@@ -1101,7 +1101,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-05T00:07:10Z,2026-27,breckenridge,2026-12-04T11:59:00Z,"Updated December 04, 2026 at 4:59 AM MST",18.0,45.0,28.0,72.0,0.0,0.0,2.0,5.0,6.0,15.0,16.0,40.0,Early Season,false,4,"in,cm",,,,,,
 2026-12-05T00:07:10Z,2026-27,crystal-mountain-wa,2026-12-04T23:51:24Z,2026-12-04T15:51:24-0800,23.0,58.0,38.0,97.0,0.0,0.0,3.0,8.0,5.0,13.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,1,11,4,85,4
 2026-12-05T00:07:10Z,2026-27,schweitzer,2026-12-04T23:26:42Z,2026-12-04T15:26:42-0800,8.0,20.0,21.0,53.0,0.0,0.0,1.0,3.0,1.0,3.0,6.0,15.0,Machine Groomed,false,,"in,cm",base,2,10,1,92,0
-2026-12-05T00:07:10Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,39,,,,
+2026-12-05T00:07:10Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,41,,,,
 2026-12-05T00:07:10Z,2026-27,soelden,,,32.3,82.0,,,,,,,,,,,,true,,cm,,26,31,,,
 2026-12-05T00:07:10Z,2026-27,stevens-pass,2026-12-04T15:32:00Z,"Updated December 04, 2026 at 7:32 AM PST",24.0,61.0,27.0,68.0,1.0,2.0,1.0,2.0,4.0,10.0,13.0,33.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-05T00:07:10Z,2026-27,telluride,,"December 4, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
