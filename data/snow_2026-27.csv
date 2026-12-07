@@ -1228,3 +1228,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-07T11:07:12Z,2026-27,tremblant,2026-12-07T10:42:21Z,2026-12-07T05:42:21-0500,0.0,0.0,4.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,5,15,5,103,5
 2026-12-07T11:45:45Z,2026-27,kicking-horse,2026-12-07T11:32:00Z,"DECEMBER 7, 2026 | 5:32am",18.9,48.0,40.2,102.0,0.4,1.0,0.4,1.0,0.4,1.0,9.8,25.0,,true,,cm,,0,,0,,0
 2026-12-07T11:45:45Z,2026-27,stratton,2026-12-07T11:14:43Z,2026-12-07T06:14:43-0500,10.0,25.0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,0,14,0,99,0
+2026-12-07T12:07:13Z,2026-27,breckenridge,2026-12-07T11:51:00Z,"Updated December 07, 2026 at 4:51 AM MST",18.0,45.0,32.0,81.0,1.0,2.0,2.0,6.0,2.0,6.0,9.0,24.0,Early Season,false,4,"in,cm",,,,,,
+2026-12-07T12:07:13Z,2026-27,sugarbush,2026-12-07T12:07:21Z,2026-12-07T07:07:21-0500,0.0,0.0,16.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",mid,0,16,0,111,0
+2026-12-07T12:07:13Z,2026-27,whistler-blackcomb,2026-12-06T21:58:00Z,"Updated December 06, 2026 at 1:58 PM PST",37.0,96.0,62.0,159.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,22.0,Snow Groomed,false,80,"in,cm",,,,,,
