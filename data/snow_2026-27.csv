@@ -1215,3 +1215,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-06T22:07:12Z,2026-27,whistler-blackcomb,2026-12-06T21:58:00Z,"Updated December 06, 2026 at 1:58 PM PST",37.0,96.0,62.0,159.0,0.0,0.0,0.0,0.0,0.0,0.0,10.0,26.0,Snow Groomed,false,80,"in,cm",,,,,,
 2026-12-06T23:07:12Z,2026-27,kitzsteinhorn,2026-12-06T23:00:00Z,"Dec 07, 2026",23.6,60.0,,,,,,,,,,,,true,,cm,,,,,,
 2026-12-06T23:07:12Z,2026-27,park-city,2026-12-06T12:20:00Z,"Updated December 06, 2026 at 5:20 AM MST",31.0,78.0,67.0,170.0,0.0,0.0,4.0,10.0,12.0,30.0,17.0,43.0,Early Season,false,53,"in,cm",,,,,,
+2026-12-07T00:07:10Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,39,,,,
+2026-12-07T00:07:10Z,2026-27,soelden,,,31.9,81.0,,,,,,,,,,,,true,,cm,,26,31,,,
+2026-12-07T00:07:10Z,2026-27,telluride,,"December 6, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
