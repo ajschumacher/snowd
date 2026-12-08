@@ -1272,3 +1272,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T01:07:11Z,2026-27,beaver-creek,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",18.0,45.0,47.0,119.0,0.0,0.0,1.0,2.0,4.0,10.0,17.0,43.0,Snow Groomed,false,2,"in,cm",,,,,,
 2026-12-08T01:07:11Z,2026-27,crested-butte,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",28.0,71.0,50.0,127.0,0.0,0.0,1.0,2.0,1.0,2.0,12.0,30.0,Snow Groomed,false,15,"in,cm",,,,,,
 2026-12-08T01:07:11Z,2026-27,vail,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",20.0,50.0,47.0,119.0,0.0,0.0,1.0,2.0,3.0,7.0,14.0,35.0,Snow Groomed,false,1,"in,cm",,,,,,
+2026-12-08T02:07:11Z,2026-27,crystal-mountain-wa,2026-12-08T01:46:00Z,2026-12-07T17:46:00-0800,23.0,58.0,38.0,97.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,4,11,10,85,4
+2026-12-08T02:07:11Z,2026-27,deer-valley,2026-12-08T01:45:22Z,2026-12-07T18:45:22-0700,25.0,64.0,45.0,114.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,37.0,Powder,false,,"in,cm",mid,7,32,19,209,6
+2026-12-08T02:07:11Z,2026-27,keystone,2026-12-07T13:00:00Z,"Updated December 07, 2026 at 6:00 AM MST",18.0,45.0,45.0,114.0,0.0,0.0,3.0,7.0,6.0,15.0,15.0,38.0,Early Season,false,3,"in,cm",,,,,,
+2026-12-08T02:07:11Z,2026-27,whistler-blackcomb,2026-12-07T22:06:00Z,"Updated December 07, 2026 at 2:06 PM PST",39.0,99.0,63.0,162.0,0.0,1.0,1.0,3.0,1.0,3.0,9.0,25.0,Variable,false,80,"in,cm",,,,,,
