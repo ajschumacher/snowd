@@ -1315,3 +1315,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T20:07:13Z,2026-27,stevens-pass,2026-12-07T14:28:00Z,"Updated December 07, 2026 at 6:28 AM PST",25.0,63.0,28.0,71.0,0.0,0.0,0.0,0.0,1.0,2.0,6.0,15.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-08T21:07:11Z,2026-27,afton-alps,2026-12-08T20:27:00Z,"Updated December 08, 2026 at 2:27 PM CST",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Low Snowfall,false,1000,"in,cm",,,,,,
 2026-12-08T21:07:11Z,2026-27,soelden,,,32.7,83.0,,,,,,,,,,,,true,,cm,,26,31,,,
+2026-12-08T22:07:12Z,2026-27,whistler-blackcomb,2026-12-08T11:39:00Z,"Updated December 08, 2026 at 3:39 AM PST",42.0,109.0,68.0,172.0,4.0,10.0,4.0,11.0,5.0,13.0,10.0,25.0,Variable,false,80,"in,cm",,,,,,
