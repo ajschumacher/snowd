@@ -1269,3 +1269,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T00:07:12Z,2026-27,soelden,,,31.5,80.0,,,,,,,,,,,,true,,cm,,26,31,,,
 2026-12-08T00:07:12Z,2026-27,stevens-pass,2026-12-07T14:28:00Z,"Updated December 07, 2026 at 6:28 AM PST",25.0,63.0,28.0,71.0,0.0,0.0,1.0,2.0,1.0,2.0,10.0,25.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-08T00:07:12Z,2026-27,telluride,,"December 7, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
+2026-12-08T01:07:11Z,2026-27,beaver-creek,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",18.0,45.0,47.0,119.0,0.0,0.0,1.0,2.0,4.0,10.0,17.0,43.0,Snow Groomed,false,2,"in,cm",,,,,,
+2026-12-08T01:07:11Z,2026-27,crested-butte,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",28.0,71.0,50.0,127.0,0.0,0.0,1.0,2.0,1.0,2.0,12.0,30.0,Snow Groomed,false,15,"in,cm",,,,,,
+2026-12-08T01:07:11Z,2026-27,vail,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",20.0,50.0,47.0,119.0,0.0,0.0,1.0,2.0,3.0,7.0,14.0,35.0,Snow Groomed,false,1,"in,cm",,,,,,
