@@ -1268,7 +1268,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T00:07:12Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,46,,,,
 2026-12-08T00:07:12Z,2026-27,soelden,,,31.5,80.0,,,,,,,,,,,,true,,cm,,26,31,,,
 2026-12-08T00:07:12Z,2026-27,stevens-pass,2026-12-07T14:28:00Z,"Updated December 07, 2026 at 6:28 AM PST",25.0,63.0,28.0,71.0,0.0,0.0,1.0,2.0,1.0,2.0,10.0,25.0,Early Season,false,44,"in,cm",,,,,,
-2026-12-08T00:07:12Z,2026-27,telluride,,"December 7, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,1,17,0,149,
+2026-12-08T00:07:12Z,2026-27,telluride,,"December 7, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,0,149,
 2026-12-08T01:07:11Z,2026-27,beaver-creek,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",18.0,45.0,47.0,119.0,0.0,0.0,1.0,2.0,4.0,10.0,17.0,43.0,Snow Groomed,false,2,"in,cm",,,,,,
 2026-12-08T01:07:11Z,2026-27,crested-butte,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",28.0,71.0,50.0,127.0,0.0,0.0,1.0,2.0,1.0,2.0,12.0,30.0,Snow Groomed,false,15,"in,cm",,,,,,
 2026-12-08T01:07:11Z,2026-27,vail,2026-12-07T12:33:00Z,"Updated December 07, 2026 at 5:33 AM MST",20.0,50.0,47.0,119.0,0.0,0.0,1.0,2.0,3.0,7.0,14.0,35.0,Snow Groomed,false,1,"in,cm",,,,,,
@@ -1301,3 +1301,8 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T13:07:12Z,2026-27,vail,2026-12-08T12:43:00Z,"Updated December 08, 2026 at 5:43 AM MST",20.0,50.0,47.0,119.0,0.0,0.0,0.0,0.0,1.0,2.0,14.0,35.0,Snow Groomed,false,1,"in,cm",,,,,,
 2026-12-08T13:26:59Z,2026-27,keystone,2026-12-08T12:50:00Z,"Updated December 08, 2026 at 5:50 AM MST",18.0,45.0,45.0,114.0,0.0,0.0,0.0,0.0,3.0,7.0,15.0,38.0,Early Season,false,3,"in,cm",,,,,,
 2026-12-08T13:26:59Z,2026-27,whistler-blackcomb,2026-12-08T11:39:00Z,"Updated December 08, 2026 at 3:39 AM PST",42.0,109.0,68.0,172.0,4.0,10.0,4.0,11.0,5.0,13.0,10.0,27.0,Variable,false,80,"in,cm",,,,,,
+2026-12-08T15:07:13Z,2026-27,heavenly,2026-12-08T14:38:00Z,"Updated December 08, 2026 at 6:38 AM PST",21.0,53.0,60.0,152.0,0.0,0.0,0.0,0.0,0.0,0.0,10.0,25.0,Variable,false,50,"in,cm",,,,,,
+2026-12-08T15:07:13Z,2026-27,kimberley,2026-12-08T14:16:00Z,"DECEMBER 8, 2026 | 8:16am",0.0,0.0,13.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8,2.0,,true,,cm,,0,,,,20
+2026-12-08T15:07:13Z,2026-27,kirkwood,2026-12-08T14:34:00Z,"Updated December 08, 2026 at 6:34 AM PST",32.0,81.0,88.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,22.0,Variable,false,52,"in,cm",,,,,,
+2026-12-08T15:07:13Z,2026-27,mammoth,2026-12-08T14:58:01Z,2026-12-08T06:58:01-0800,40.0,102.0,69.0,175.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",mid,0,25,166,181,69
+2026-12-08T15:07:13Z,2026-27,northstar,2026-12-07T15:13:00Z,"Updated December 07, 2026 at 7:13 AM PST",34.0,86.0,79.0,200.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,22.0,Variable,true,51,"in,cm",,,,,,
