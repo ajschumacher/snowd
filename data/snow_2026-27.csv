@@ -1312,3 +1312,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T16:07:11Z,2026-27,snowshoe,2026-12-08T15:41:16Z,2026-12-08T10:41:16-0500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",mid,0,13,0,61,0
 2026-12-08T17:07:18Z,2026-27,palisades-tahoe,2026-12-08T16:17:59Z,2026-12-08T08:17:59-0800,32.0,81.0,88.0,224.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,36.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,15,39,169,296,25
 2026-12-08T18:07:14Z,2026-27,beaver-creek,2026-12-08T12:45:00Z,"Updated December 08, 2026 at 5:45 AM MST",18.0,45.0,43.0,109.0,0.0,0.0,0.0,0.0,1.0,2.0,13.0,33.0,Snow Groomed,false,2,"in,cm",,,,,,
+2026-12-08T20:07:13Z,2026-27,stevens-pass,2026-12-07T14:28:00Z,"Updated December 07, 2026 at 6:28 AM PST",25.0,63.0,28.0,71.0,0.0,0.0,0.0,0.0,1.0,2.0,6.0,15.0,Early Season,false,44,"in,cm",,,,,,
