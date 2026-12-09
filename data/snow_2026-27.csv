@@ -1326,3 +1326,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-09T00:07:13Z,2026-27,telluride,,"December 8, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,0,149,
 2026-12-09T00:07:13Z,2026-27,whistler-blackcomb,2026-12-08T22:32:00Z,"Updated December 08, 2026 at 2:32 PM PST",44.0,113.0,70.0,179.0,2.0,7.0,6.0,17.0,8.0,20.0,12.0,32.0,Variable,false,80,"in,cm",,,,,,
 2026-12-09T02:07:12Z,2026-27,stratton,2026-12-09T01:31:54Z,2026-12-08T20:31:54-0500,10.0,25.0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,4,14,12,99,12
+2026-12-09T03:07:11Z,2026-27,nakiska,2026-12-09T02:43:00Z,"DECEMBER 8, 2026 | 8:43pm",15.7,40.0,23.2,59.0,0.4,1.0,1.2,3.0,1.6,4.0,3.5,9.0,Machine Groomed,true,,cm,,3,,10,,9
