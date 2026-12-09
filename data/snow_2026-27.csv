@@ -1321,7 +1321,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-08T23:07:12Z,2026-27,whistler-blackcomb,2026-12-08T22:32:00Z,"Updated December 08, 2026 at 2:32 PM PST",44.0,113.0,70.0,179.0,6.0,17.0,6.0,17.0,8.0,20.0,12.0,32.0,Variable,false,80,"in,cm",,,,,,
 2026-12-09T00:07:13Z,2026-27,crystal-mountain-wa,2026-12-09T00:03:34Z,2026-12-08T16:03:34-0800,23.0,58.0,38.0,97.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,0,11,6,85,4
 2026-12-09T00:07:13Z,2026-27,schweitzer,2026-12-08T23:15:11Z,2026-12-08T15:15:11-0800,12.0,30.0,25.0,64.0,3.0,8.0,4.0,10.0,4.0,10.0,6.0,15.0,Machine Groomed,false,,"in,cm",base,2,10,3,92,0
-2026-12-09T00:07:13Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,43,,,,
+2026-12-09T00:07:13Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,45,,,,
 2026-12-09T00:07:13Z,2026-27,soelden,,,32.7,83.0,,,,,,,,,,,,true,,cm,,26,31,,,
 2026-12-09T00:07:13Z,2026-27,telluride,,"December 8, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,0,149,
 2026-12-09T00:07:13Z,2026-27,whistler-blackcomb,2026-12-08T22:32:00Z,"Updated December 08, 2026 at 2:32 PM PST",44.0,113.0,70.0,179.0,2.0,7.0,6.0,17.0,8.0,20.0,12.0,32.0,Variable,false,80,"in,cm",,,,,,
