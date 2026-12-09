@@ -1331,3 +1331,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-09T11:07:16Z,2026-27,stowe,2026-12-09T10:31:00Z,"Updated December 09, 2026 at 5:31 AM EST",12.0,30.0,14.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-09T11:07:16Z,2026-27,tremblant,2026-12-09T10:35:58Z,2026-12-09T05:35:58-0500,0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,5,15,5,103,5
 2026-12-09T11:07:16Z,2026-27,whistler-blackcomb,2026-12-08T22:32:00Z,"Updated December 08, 2026 at 2:32 PM PST",44.0,113.0,70.0,179.0,0.0,0.0,6.0,17.0,8.0,20.0,12.0,32.0,Variable,false,80,"in,cm",,,,,,
+2026-12-09T12:07:12Z,2026-27,breckenridge,2026-12-08T12:39:00Z,"Updated December 08, 2026 at 5:39 AM MST",18.0,45.0,32.0,81.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,24.0,Early Season,false,4,"in,cm",,,,,,
+2026-12-09T12:07:12Z,2026-27,stevens-pass,2026-12-07T14:28:00Z,"Updated December 07, 2026 at 6:28 AM PST",25.0,63.0,28.0,71.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,15.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-09T12:07:12Z,2026-27,sugarbush,2026-12-09T11:29:49Z,2026-12-09T06:29:49-0500,0.0,0.0,16.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed Frozen Granular,false,,"in,cm",mid,2,16,4,111,4
+2026-12-09T12:07:12Z,2026-27,whistler-blackcomb,2026-12-09T11:53:00Z,"Updated December 09, 2026 at 3:53 AM PST",44.0,112.0,71.0,180.0,0.0,1.0,3.0,8.0,8.0,21.0,13.0,33.0,Snow Groomed,false,80,"in,cm",,,,,,
