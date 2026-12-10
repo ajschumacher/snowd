@@ -1390,3 +1390,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-10T04:07:13Z,2026-27,nakiska,2026-12-10T03:51:00Z,"DECEMBER 9, 2026 | 9:51pm",16.1,41.0,23.2,59.0,0.0,0.0,0.0,0.0,1.2,3.0,2.4,6.0,Machine Groomed,true,,cm,,3,,10,,9
 2026-12-10T07:07:13Z,2026-27,kitzsteinhorn,2026-12-09T23:00:00Z,"Dec 10, 2026",39.4,100.0,,,,,,,,,,,,true,,cm,,,,,,
 2026-12-10T07:07:13Z,2026-27,soelden,,,36.6,93.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-10T09:07:12Z,2026-27,soelden,,,35.4,90.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-10T09:07:12Z,2026-27,stowe,2026-12-09T20:28:00Z,"Updated December 09, 2026 at 3:28 PM EST",12.0,30.0,17.0,43.0,0.0,0.0,3.0,7.0,3.0,7.0,3.0,7.0,Snow Groomed,false,85,"in,cm",,,,,,
