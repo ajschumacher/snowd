@@ -1378,7 +1378,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-09T23:07:12Z,2026-27,schweitzer,2026-12-09T22:51:28Z,2026-12-09T14:51:28-0800,14.0,36.0,28.0,71.0,2.0,5.0,3.0,8.0,7.0,18.0,8.0,20.0,New natural snow,false,,"in,cm",base,2,10,4,92,0
 2026-12-09T23:07:12Z,2026-27,whistler-blackcomb,2026-12-09T22:04:00Z,"Updated December 09, 2026 at 2:04 PM PST",44.0,114.0,72.0,182.0,1.0,3.0,1.0,3.0,8.0,20.0,14.0,35.0,Snow Groomed,false,80,"in,cm",,,,,,
 2026-12-10T00:07:11Z,2026-27,june-mountain,2026-12-09T23:24:41Z,2026-12-09T15:24:41-0800,0.0,0.0,33.0,84.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,N/A,false,,"in,cm",base,0,7,0,38,0
-2026-12-10T00:07:11Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,46,,,,
+2026-12-10T00:07:11Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,47,,,,
 2026-12-10T00:07:11Z,2026-27,soelden,,,38.2,97.0,,,,,,,,,,,,true,,cm,,19,31,,,
 2026-12-10T00:07:11Z,2026-27,telluride,,"December 9, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,0,149,
 2026-12-10T00:07:11Z,2026-27,whistler-blackcomb,2026-12-09T22:04:00Z,"Updated December 09, 2026 at 2:04 PM PST",44.0,114.0,72.0,182.0,0.0,2.0,1.0,3.0,8.0,20.0,14.0,35.0,Snow Groomed,false,80,"in,cm",,,,,,
@@ -1388,3 +1388,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-10T02:07:11Z,2026-27,keystone,2026-12-09T13:15:00Z,"Updated December 09, 2026 at 6:15 AM MST",18.0,45.0,47.0,119.0,0.0,0.0,2.0,5.0,2.0,5.0,17.0,43.0,Early Season,false,3,"in,cm",,,,,,
 2026-12-10T03:07:13Z,2026-27,stevens-pass,2026-12-10T00:00:00Z,"Updated December 09, 2026 at 4:00 PM PST",25.0,63.0,38.0,96.0,3.0,7.0,10.0,25.0,10.0,25.0,15.0,38.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-10T04:07:13Z,2026-27,nakiska,2026-12-10T03:51:00Z,"DECEMBER 9, 2026 | 9:51pm",16.1,41.0,23.2,59.0,0.0,0.0,0.0,0.0,1.2,3.0,2.4,6.0,Machine Groomed,true,,cm,,3,,10,,9
+2026-12-10T07:07:13Z,2026-27,kitzsteinhorn,2026-12-09T23:00:00Z,"Dec 10, 2026",39.4,100.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-10T07:07:13Z,2026-27,soelden,,,36.6,93.0,,,,,,,,,,,,true,,cm,,16,31,,,
