@@ -1382,3 +1382,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-10T00:07:11Z,2026-27,soelden,,,38.2,97.0,,,,,,,,,,,,true,,cm,,19,31,,,
 2026-12-10T00:07:11Z,2026-27,telluride,,"December 9, 2026 at 5:07pm",20.0,50.8,24.0,61.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,0,149,
 2026-12-10T00:07:11Z,2026-27,whistler-blackcomb,2026-12-09T22:04:00Z,"Updated December 09, 2026 at 2:04 PM PST",44.0,114.0,72.0,182.0,0.0,2.0,1.0,3.0,8.0,20.0,14.0,35.0,Snow Groomed,false,80,"in,cm",,,,,,
+2026-12-10T01:07:23Z,2026-27,breckenridge,2026-12-09T12:47:00Z,"Updated December 09, 2026 at 5:47 AM MST",18.0,45.0,33.0,83.0,0.0,0.0,1.0,2.0,1.0,2.0,10.0,26.0,Early Season,false,4,"in,cm",,,,,,
+2026-12-10T01:07:23Z,2026-27,crystal-mountain-wa,2026-12-10T01:00:47Z,2026-12-09T17:00:47-0800,24.0,61.0,40.0,102.0,2.0,5.0,2.0,5.0,2.0,5.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,2,11,10,85,4
+2026-12-10T01:07:23Z,2026-27,stevens-pass,2026-12-10T00:00:00Z,"Updated December 09, 2026 at 4:00 PM PST",25.0,63.0,38.0,96.0,10.0,25.0,10.0,25.0,10.0,25.0,15.0,38.0,Early Season,false,44,"in,cm",,,,,,
