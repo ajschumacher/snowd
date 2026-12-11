@@ -1455,3 +1455,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-11T01:07:13Z,2026-27,stevens-pass,2026-12-11T00:13:00Z,"Updated December 10, 2026 at 4:13 PM PST",25.0,63.0,39.0,99.0,1.0,2.0,1.0,2.0,11.0,27.0,13.0,33.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-11T01:07:13Z,2026-27,vail,2026-12-10T12:40:00Z,"Updated December 10, 2026 at 5:40 AM MST",23.0,58.0,53.0,134.0,0.0,0.0,6.0,15.0,6.0,15.0,14.0,35.0,Powder,false,1,"in,cm",,,,,,
 2026-12-11T02:07:11Z,2026-27,soelden,,,41.7,106.0,,,,,,,,,,,,true,,cm,,8,31,,,
+2026-12-11T03:07:11Z,2026-27,nakiska,2026-12-11T02:52:00Z,"DECEMBER 10, 2026 | 8:52pm",15.7,40.0,23.6,60.0,0.4,1.0,0.4,1.0,0.4,1.0,2.8,7.0,Machine Groomed,true,,cm,,3,,10,,9
