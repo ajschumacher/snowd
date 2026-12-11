@@ -1441,7 +1441,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-10T23:07:12Z,2026-27,soelden,,,37.8,96.0,,,,,,,,,,,,true,,cm,,8,31,,,
 2026-12-10T23:07:12Z,2026-27,whistler-blackcomb,2026-12-10T22:25:00Z,"Updated December 10, 2026 at 2:25 PM PST",53.0,136.0,85.0,217.0,12.0,31.0,12.0,31.0,13.0,34.0,22.0,56.0,Wet Snow,false,80,"in,cm",,,,,,
 2026-12-11T00:07:12Z,2026-27,breckenridge,2026-12-10T11:44:00Z,"Updated December 10, 2026 at 4:44 AM MST",18.0,45.0,36.0,91.0,0.0,0.0,3.0,7.0,4.0,10.0,9.0,24.0,Early Season,false,4,"in,cm",,,,,,
-2026-12-11T00:07:12Z,2026-27,schweitzer,2026-12-10T23:40:27Z,2026-12-10T15:40:27-0800,10.0,25.0,28.0,71.0,0.0,0.0,0.0,0.0,3.0,8.0,8.0,20.0,Machine Groomed Variable Conditions,false,,"in,cm",base,3,10,8,92,0
+2026-12-11T00:07:12Z,2026-27,schweitzer,2026-12-10T23:40:27Z,2026-12-10T15:40:27-0800,10.0,25.0,28.0,71.0,0.0,0.0,0.0,0.0,3.0,8.0,8.0,20.0,Machine Groomed Variable Conditions,false,,"in,cm",base,3,10,8,92,5
 2026-12-11T00:07:12Z,2026-27,ski-arlberg,,,39.4,100.0,,,,,,,,,,,new powder,true,,cm,,44,,,,
 2026-12-11T00:07:12Z,2026-27,soelden,,,38.6,98.0,,,,,,,,,,,,true,,cm,,8,31,,,
 2026-12-11T00:07:12Z,2026-27,stevens-pass,2026-12-10T14:13:00Z,"Updated December 10, 2026 at 6:13 AM PST",23.0,58.0,38.0,96.0,0.0,0.0,0.0,0.0,10.0,25.0,12.0,30.0,Early Season,false,44,"in,cm",,,,,,
@@ -1458,5 +1458,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-11T03:07:11Z,2026-27,nakiska,2026-12-11T02:52:00Z,"DECEMBER 10, 2026 | 8:52pm",15.7,40.0,23.6,60.0,0.4,1.0,0.4,1.0,0.4,1.0,2.8,7.0,Machine Groomed,true,,cm,,3,,10,,9
 2026-12-11T04:07:11Z,2026-27,soelden,,,46.1,117.0,,,,,,,,,,,,true,,cm,,8,31,,,
 2026-12-11T06:07:12Z,2026-27,telluride,,"December 10, 2026 at 11:07pm",20.0,50.8,76.0,193.0,3.0,7.6,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,,in,,2,17,5,149,
-2026-12-11T07:07:19Z,2026-27,soelden,,,47.2,120.0,,,,,,,,,,,,true,,cm,,9,31,,,
-2026-12-11T08:07:20Z,2026-27,ski-arlberg,,,57.1,145.0,,,,,,,,,,,powder – slush,true,,cm,,29,,,,
+2026-12-11T07:07:19Z,2026-27,soelden,,,47.2,120.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-11T08:07:20Z,2026-27,ski-arlberg,,,57.1,145.0,,,,,,,,,,,powder – slush,true,,cm,,32,,,,
