@@ -1477,7 +1477,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-11T13:07:12Z,2026-27,breckenridge,2026-12-11T12:40:00Z,"Updated December 11, 2026 at 5:40 AM MST",18.0,45.0,36.0,91.0,0.0,0.0,0.0,0.0,3.0,7.0,7.0,19.0,Early Season,false,4,"in,cm",,,,,,
 2026-12-11T13:07:12Z,2026-27,crested-butte,2026-12-11T12:43:00Z,"Updated December 11, 2026 at 5:43 AM MST",28.0,71.0,51.0,129.0,0.0,0.0,0.0,0.0,1.0,2.0,5.0,12.0,Snow Groomed,false,15,"in,cm",,,,,,
 2026-12-11T13:07:12Z,2026-27,crystal-mountain-wa,2026-12-11T17:34:20Z,2026-12-11T09:34:20-0800,36.0,91.0,52.0,132.0,10.0,25.0,13.0,33.0,15.0,38.0,0.0,0.0,Obstacles Exist,false,,"in,cm",mid,6,11,28,85,4
-2026-12-11T13:07:12Z,2026-27,deer-valley,2026-12-11T12:13:11Z,2026-12-11T05:13:11-0700,24.0,61.0,45.0,114.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,37.0,Packed Powder,false,,"in,cm",mid,11,32,39,209,6
+2026-12-11T13:07:12Z,2026-27,deer-valley,2026-12-11T12:13:11Z,2026-12-11T05:13:11-0700,24.0,61.0,45.0,114.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,37.0,Packed Powder,false,,"in,cm",mid,11,32,40,209,6
 2026-12-11T13:07:12Z,2026-27,hunter,2026-12-11T12:50:00Z,"Updated December 11, 2026 at 7:50 AM EST",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Early Season,false,73,"in,cm",,,,,,
 2026-12-11T13:07:12Z,2026-27,keystone,2026-12-11T12:50:00Z,"Updated December 11, 2026 at 5:50 AM MST",17.0,43.0,50.0,127.0,0.0,0.0,0.0,0.0,5.0,12.0,14.0,35.0,Early Season,false,3,"in,cm",,,,,,
 2026-12-11T13:07:12Z,2026-27,mount-snow,2026-12-11T12:58:00Z,"Updated December 11, 2026 at 7:58 AM EST",0.0,0.0,5.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,false,0,"in,cm",,,,,,
@@ -1528,3 +1528,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-12T01:07:11Z,2026-27,stevens-pass,2026-12-12T00:34:00Z,"Updated December 11, 2026 at 4:34 PM PST",41.0,104.0,56.0,142.0,17.0,43.0,17.0,43.0,18.0,45.0,29.0,73.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-12T02:07:12Z,2026-27,nakiska,2026-12-12T01:54:00Z,"DECEMBER 11, 2026 | 7:54pm",23.6,60.0,33.1,84.0,1.2,3.0,1.2,3.0,9.8,25.0,11.4,29.0,Machine Groomed,true,,cm,,3,,12,,10
 2026-12-12T02:07:12Z,2026-27,stevens-pass,2026-12-12T00:34:00Z,"Updated December 11, 2026 at 4:34 PM PST",41.0,104.0,56.0,142.0,14.0,35.0,17.0,43.0,18.0,45.0,29.0,73.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-12T04:07:11Z,2026-27,soelden,,,48.0,122.0,,,,,,,,,,,,true,,cm,,14,31,,,
