@@ -1591,3 +1591,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-13T01:07:11Z,2026-27,vail,2026-12-12T12:44:00Z,"Updated December 12, 2026 at 5:44 AM MST",26.0,66.0,60.0,152.0,0.0,0.0,7.0,17.0,7.0,17.0,16.0,40.0,Powder,false,1,"in,cm",,,,,,
 2026-12-13T06:07:13Z,2026-27,nakiska,2026-12-13T05:40:00Z,"DECEMBER 12, 2026 | 11:40pm",23.6,60.0,33.1,84.0,0.0,0.0,0.0,0.0,1.2,3.0,11.4,29.0,Machine Groomed,true,,cm,,3,,12,,11
 2026-12-13T08:07:13Z,2026-27,kitzsteinhorn,2026-12-12T23:00:00Z,"Dec 13, 2026",45.3,115.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-13T08:44:38Z,2026-27,stowe,2026-12-12T20:19:00Z,"Updated December 12, 2026 at 3:19 PM EST",12.0,30.0,18.0,45.0,0.0,0.0,1.0,2.0,1.0,2.0,4.0,10.0,Snow Groomed,false,85,"in,cm",,,,,,
