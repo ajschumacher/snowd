@@ -1589,3 +1589,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-13T01:07:11Z,2026-27,park-city,2026-12-12T12:22:00Z,"Updated December 12, 2026 at 5:22 AM MST",32.0,81.0,75.0,190.0,0.0,0.0,8.0,20.0,8.0,20.0,12.0,30.0,Powder,false,53,"in,cm",,,,,,
 2026-12-13T01:07:11Z,2026-27,stevens-pass,2026-12-13T00:13:00Z,"Updated December 12, 2026 at 4:13 PM PST",37.0,94.0,56.0,142.0,0.0,0.0,0.0,0.0,17.0,43.0,29.0,73.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-13T01:07:11Z,2026-27,vail,2026-12-12T12:44:00Z,"Updated December 12, 2026 at 5:44 AM MST",26.0,66.0,60.0,152.0,0.0,0.0,7.0,17.0,7.0,17.0,16.0,40.0,Powder,false,1,"in,cm",,,,,,
+2026-12-13T06:07:13Z,2026-27,nakiska,2026-12-13T05:40:00Z,"DECEMBER 12, 2026 | 11:40pm",23.6,60.0,33.1,84.0,0.0,0.0,0.0,0.0,1.2,3.0,11.4,29.0,Machine Groomed,true,,cm,,3,,12,,11
