@@ -1650,3 +1650,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-14T01:07:08Z,2026-27,park-city,2026-12-13T12:29:00Z,"Updated December 13, 2026 at 5:29 AM MST",36.0,91.0,81.0,205.0,0.0,0.0,6.0,15.0,14.0,35.0,14.0,35.0,Powder,false,53,"in,cm",,,,,,
 2026-12-14T01:07:08Z,2026-27,stevens-pass,2026-12-14T00:10:00Z,"Updated December 13, 2026 at 4:10 PM PST",43.0,109.0,66.0,167.0,7.0,17.0,10.0,25.0,10.0,25.0,39.0,99.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-14T01:07:08Z,2026-27,vail,2026-12-13T12:36:00Z,"Updated December 13, 2026 at 5:36 AM MST",26.0,66.0,61.0,154.0,0.0,0.0,1.0,2.0,8.0,20.0,15.0,38.0,Snow Groomed,false,1,"in,cm",,,,,,
+2026-12-14T02:07:12Z,2026-27,soelden,,,49.6,126.0,,,,,,,,,,,,true,,cm,,26,31,,,
+2026-12-14T02:07:12Z,2026-27,whistler-blackcomb,2026-12-13T22:00:00Z,"Updated December 13, 2026 at 2:00 PM PST",49.0,126.0,86.0,220.0,0.0,0.0,1.0,3.0,1.0,3.0,23.0,58.0,Snow Groomed,false,80,"in,cm",,,,,,
