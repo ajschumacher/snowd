@@ -1658,3 +1658,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-14T07:07:13Z,2026-27,crystal-mountain-wa,2026-12-14T06:14:52Z,2026-12-13T22:14:52-0800,36.0,91.0,56.0,142.0,2.0,5.0,2.0,5.0,3.0,8.0,0.0,0.0,Obstacles Exist,false,,"in,cm",mid,7,11,40,85,14
 2026-12-14T07:07:13Z,2026-27,ski-arlberg,,,65.0,165.0,,,,,,,,,,,new powder,true,,cm,,50,,,,
 2026-12-14T08:07:12Z,2026-27,kitzsteinhorn,2026-12-13T23:00:00Z,"Dec 14, 2026",47.2,120.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-14T10:07:23Z,2026-27,soelden,,,52.4,133.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-14T10:07:23Z,2026-27,stowe,2026-12-14T09:44:00Z,"Updated December 14, 2026 at 4:44 AM EST",12.0,30.0,18.0,45.0,0.0,0.0,0.0,0.0,1.0,2.0,4.0,10.0,Snow Groomed,false,85,"in,cm",,,,,,
