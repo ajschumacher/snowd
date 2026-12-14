@@ -1703,3 +1703,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-14T16:07:14Z,2026-27,snow-valley,2026-12-14T15:57:04Z,2026-12-14T07:57:04-0800,12.0,30.0,12.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",base,5,10,4,32,4
 2026-12-14T16:07:14Z,2026-27,stevens-pass,2026-12-14T15:47:00Z,"Updated December 14, 2026 at 7:47 AM PST",41.0,104.0,67.0,170.0,1.0,2.0,8.0,20.0,11.0,27.0,39.0,99.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-14T20:07:21Z,2026-27,soelden,,,51.2,130.0,,,,,,,,,,,,true,,cm,,15,31,,,
+2026-12-14T21:07:13Z,2026-27,stowe,2026-12-14T19:30:00Z,"Updated December 14, 2026 at 2:30 PM EST",12.0,30.0,18.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,10.0,Variable,false,85,"in,cm",,,,,,
