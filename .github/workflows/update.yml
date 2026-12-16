@@ -38,7 +38,13 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
+      # The tip of main as it is now, not as it was when this run was created.
+      # The default is the latter, and a run can wait in the queue above while
+      # another commits. Starting from the older copy, it rewrites the same
+      # rows and fails on a merge conflict.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
