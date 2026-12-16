@@ -1792,3 +1792,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-16T01:07:12Z,2026-27,vail,2026-12-15T12:33:00Z,"Updated December 15, 2026 at 5:33 AM MST",29.0,73.0,66.0,167.0,0.0,0.0,4.0,10.0,5.0,12.0,19.0,48.0,Powder,false,1,"in,cm",,,,,,
 2026-12-16T02:07:11Z,2026-27,whistler-blackcomb,2026-12-15T22:36:00Z,"Updated December 15, 2026 at 2:36 PM PST",54.0,138.0,93.0,237.0,0.0,0.0,6.0,16.0,6.0,17.0,21.0,54.0,Variable,false,80,"in,cm",,,,,,
 2026-12-16T09:07:13Z,2026-27,soelden,,,47.6,121.0,,,,,,,,,,,,true,,cm,,27,31,,,
+2026-12-16T10:07:15Z,2026-27,stowe,2026-12-16T09:45:00Z,"Updated December 16, 2026 at 4:45 AM EST",12.0,30.0,18.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,10.0,Variable,false,85,"in,cm",,,,,,
