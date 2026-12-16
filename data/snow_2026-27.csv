@@ -1780,7 +1780,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-15T23:07:13Z,2026-27,kitzsteinhorn,2026-12-15T23:00:00Z,"Dec 16, 2026",47.2,120.0,,,,,,,,,,,,true,,cm,,,,,,
 2026-12-15T23:07:13Z,2026-27,rusutsu,2026-12-15T22:31:00Z,16/12/2026(Wed.) 7:31,13.8,35.0,46.5,118.0,,,,,,,,,Dry Snow,false,,cm,,,,,,
 2026-12-15T23:07:13Z,2026-27,whistler-blackcomb,2026-12-15T22:36:00Z,"Updated December 15, 2026 at 2:36 PM PST",54.0,138.0,93.0,237.0,6.0,16.0,6.0,16.0,6.0,17.0,21.0,54.0,Variable,false,80,"in,cm",,,,,,
-2026-12-16T00:07:20Z,2026-27,schweitzer,2026-12-15T23:10:16Z,2026-12-15T15:10:16-0800,17.0,43.0,39.0,99.0,4.0,10.0,7.0,18.0,7.0,18.0,14.0,36.0,New natural snow,false,,"in,cm",base,5,10,35,92,0
+2026-12-16T00:07:20Z,2026-27,schweitzer,2026-12-15T23:10:16Z,2026-12-15T15:10:16-0800,17.0,43.0,39.0,99.0,4.0,10.0,7.0,18.0,7.0,18.0,14.0,36.0,New natural snow,false,,"in,cm",base,5,10,35,92,2
 2026-12-16T00:07:20Z,2026-27,ski-arlberg,,,63.0,160.0,,,,,,,,,,,new powder,true,,cm,,,,,,
 2026-12-16T00:07:20Z,2026-27,soelden,,,48.8,124.0,,,,,,,,,,,,true,,cm,,27,31,,,
 2026-12-16T00:07:20Z,2026-27,stevens-pass,2026-12-16T00:03:00Z,"Updated December 15, 2026 at 4:03 PM PST",45.0,114.0,77.0,195.0,10.0,25.0,10.0,25.0,11.0,27.0,49.0,124.0,Early Season,false,44,"in,cm",,,,,,
@@ -1791,3 +1791,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-16T01:07:12Z,2026-27,stevens-pass,2026-12-16T00:03:00Z,"Updated December 15, 2026 at 4:03 PM PST",45.0,114.0,77.0,195.0,3.0,7.0,10.0,25.0,11.0,27.0,49.0,124.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-16T01:07:12Z,2026-27,vail,2026-12-15T12:33:00Z,"Updated December 15, 2026 at 5:33 AM MST",29.0,73.0,66.0,167.0,0.0,0.0,4.0,10.0,5.0,12.0,19.0,48.0,Powder,false,1,"in,cm",,,,,,
 2026-12-16T02:07:11Z,2026-27,whistler-blackcomb,2026-12-15T22:36:00Z,"Updated December 15, 2026 at 2:36 PM PST",54.0,138.0,93.0,237.0,0.0,0.0,6.0,16.0,6.0,17.0,21.0,54.0,Variable,false,80,"in,cm",,,,,,
+2026-12-16T09:07:13Z,2026-27,soelden,,,47.6,121.0,,,,,,,,,,,,true,,cm,,27,31,,,
