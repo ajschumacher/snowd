@@ -1917,3 +1917,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-17T22:53:52Z,2026-27,rusutsu,2026-12-17T22:31:00Z,18/12/2026(Fri.) 7:31,13.8,35.0,49.2,125.0,,,2.8,7.0,,,,,Wet Snow,false,,cm,,,,,,
 2026-12-17T22:53:52Z,2026-27,stowe,2026-12-17T20:10:00Z,"Updated December 17, 2026 at 3:10 PM EST",12.0,30.0,20.0,50.0,0.0,0.0,1.0,2.0,2.0,5.0,3.0,7.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-17T22:53:52Z,2026-27,whistler-blackcomb,2026-12-17T21:55:00Z,"Updated December 17, 2026 at 1:55 PM PST",56.0,144.0,98.0,248.0,3.0,10.0,3.0,10.0,4.0,11.0,12.0,31.0,Snow Groomed,false,80,"in,cm",,,,,,
+2026-12-17T23:07:18Z,2026-27,kitzsteinhorn,2026-12-17T23:00:00Z,"Dec 18, 2026",47.2,120.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-17T23:07:18Z,2026-27,schweitzer,2026-12-17T22:56:19Z,2026-12-17T14:56:19-0800,17.0,43.0,40.0,102.0,0.0,0.0,1.0,3.0,1.0,3.0,12.0,30.0,New natural snow,false,,"in,cm",base,5,10,41,92,12
