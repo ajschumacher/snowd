@@ -1862,3 +1862,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-17T06:07:14Z,2026-27,deer-valley,2026-12-17T05:14:20Z,2026-12-16T22:14:20-0700,29.0,74.0,58.0,147.0,0.0,0.0,0.0,0.0,5.0,13.0,14.0,36.0,Machine Groomed,false,,"in,cm",mid,12,32,52,209,24
 2026-12-17T08:07:13Z,2026-27,laurel-mountain,2026-12-16T19:24:00Z,"Updated December 16, 2026 at 2:24 PM EST",0.0,0.0,3.0,7.0,0.0,0.0,3.0,7.0,3.0,7.0,3.0,7.0,,false,587,"in,cm",,,,,,
 2026-12-17T09:07:17Z,2026-27,afton-alps,2026-12-16T20:01:00Z,"Updated December 16, 2026 at 2:01 PM CST",0.0,0.0,1.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,2.0,Crusted,false,1000,"in,cm",,,,,,
+2026-12-17T10:07:12Z,2026-27,stowe,2026-12-16T21:45:00Z,"Updated December 16, 2026 at 4:45 PM EST",12.0,30.0,19.0,48.0,0.0,0.0,1.0,2.0,1.0,2.0,2.0,5.0,Variable,false,85,"in,cm",,,,,,
