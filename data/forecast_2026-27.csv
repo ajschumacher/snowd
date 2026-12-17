@@ -9028,7 +9028,6 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-17T05:07:13Z,2026-27,whistler-blackcomb,2026-12-19,15.0,14.0,-9.0,-10.0,Nil,,Nil,,Sunny with cloudy periods.,Calm,0.0
 2026-12-17T05:07:13Z,2026-27,whistler-blackcomb,2026-12-23,32.0,32.0,0.0,0.0,9,,25,,Snow.,High,40.0
 2026-12-17T05:07:13Z,2026-27,whitetail,2026-12-21,47.0,34.0,8.0,1.0,0,,0,,Mostly Clear,W,5.91
-2026-12-17T05:07:13Z,2026-27,wildcat,2026-12-20,27.0,20.0,-3.0,-7.0,0-1,0-1,0-2,0-2,Cloudy,SSW,1.64
 2026-12-17T06:07:14Z,2026-27,afton-alps,2026-12-17,31.0,22.0,-1.0,-6.0,0,0,0,0,Cloudy,NW,8.36
 2026-12-17T06:07:14Z,2026-27,afton-alps,2026-12-18,22.0,15.0,-6.0,-9.0,0,0,0,0,Partly Cloudy,SW,4.84
 2026-12-17T06:07:14Z,2026-27,afton-alps,2026-12-20,37.0,29.0,2.0,-2.0,0,0,0,0,Mostly Cloudy,WSW,8.68
@@ -9106,7 +9105,6 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-17T06:07:14Z,2026-27,mount-sunapee,2026-12-17,30.0,21.0,-1.0,-7.0,0,0,0,0,Windy,WNW,7.77
 2026-12-17T06:07:14Z,2026-27,mount-sunapee,2026-12-18,34.0,24.0,1.0,-5.0,0,0,0,0,Mostly Cloudy,WSW,4.23
 2026-12-17T06:07:14Z,2026-27,mount-sunapee,2026-12-19,29.0,21.0,-2.0,-7.0,0,0,0,0,Mostly Clear,W,6.74
-2026-12-17T06:07:14Z,2026-27,mount-sunapee,2026-12-20,28.0,19.0,-3.0,-7.0,0-1,0-1,0-2,0-2,Mostly Cloudy,SW,3.57
 2026-12-17T06:07:14Z,2026-27,mount-sunapee,2026-12-21,32.0,26.0,0.0,-4.0,0,,0,,Partly Cloudy,W,8.0
 2026-12-17T06:07:14Z,2026-27,mt-brighton,2026-12-17,32.0,19.0,0.0,-7.0,0-1,0,0-2,0,Cloudy,S,7.33
 2026-12-17T06:07:14Z,2026-27,mt-brighton,2026-12-18,31.0,25.0,-1.0,-4.0,0,0,0,0,Cloudy,WNW,8.39
@@ -9167,3 +9165,5 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-17T06:07:14Z,2026-27,wilmot,2026-12-19,35.0,19.0,2.0,-7.0,0,0,0,0,Mostly Cloudy,SW,11.63
 2026-12-17T06:07:14Z,2026-27,wilmot,2026-12-20,40.0,31.0,4.0,-1.0,0,0,0,0,Mostly Cloudy,WSW,10.34
 2026-12-17T06:07:14Z,2026-27,wilmot,2026-12-21,46.0,31.0,8.0,-1.0,0,,0,,Partly Cloudy,S,11.2
+2026-12-17T06:13:30Z,2026-27,mount-sunapee,2026-12-20,28.0,19.0,-3.0,-7.0,0,0-1,0,0-2,Mostly Cloudy,SW,3.57
+2026-12-17T06:13:30Z,2026-27,wildcat,2026-12-20,27.0,19.0,-3.0,-7.0,0,0-1,0,0-2,Cloudy,SSW,1.63
