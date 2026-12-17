@@ -1910,3 +1910,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-17T19:07:15Z,2026-27,okemo,2026-12-17T18:59:00Z,"Updated December 17, 2026 at 1:59 PM EST",0.0,0.0,6.0,15.0,6.0,15.0,6.0,15.0,6.0,15.0,6.0,15.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-17T20:07:11Z,2026-27,afton-alps,2026-12-16T20:01:00Z,"Updated December 16, 2026 at 2:01 PM CST",0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,Crusted,false,1000,"in,cm",,,,,,
 2026-12-17T20:07:11Z,2026-27,laurel-mountain,2026-12-16T19:24:00Z,"Updated December 16, 2026 at 2:24 PM EST",0.0,0.0,3.0,7.0,0.0,0.0,0.0,0.0,3.0,7.0,3.0,7.0,,false,587,"in,cm",,,,,,
+2026-12-17T22:07:17Z,2026-27,nakiska,2026-12-17T21:51:00Z,"DECEMBER 17, 2026 | 3:51pm",19.7,50.0,33.1,84.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,28.0,Machine Groomed,true,,cm,,4,,15,,12
+2026-12-17T22:07:17Z,2026-27,northstar,2026-12-17T21:14:00Z,"Updated December 17, 2026 at 1:14 PM PST",29.0,73.0,79.0,200.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable,true,51,"in,cm",,,,,,
+2026-12-17T22:07:17Z,2026-27,stowe,2026-12-17T20:10:00Z,"Updated December 17, 2026 at 3:10 PM EST",12.0,30.0,20.0,50.0,1.0,2.0,1.0,2.0,2.0,5.0,3.0,7.0,Snow Groomed,false,85,"in,cm",,,,,,
+2026-12-17T22:07:17Z,2026-27,whistler-blackcomb,2026-12-17T21:55:00Z,"Updated December 17, 2026 at 1:55 PM PST",56.0,144.0,98.0,248.0,3.0,10.0,4.0,11.0,4.0,11.0,19.0,49.0,Snow Groomed,false,80,"in,cm",,,,,,
