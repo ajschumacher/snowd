@@ -1889,7 +1889,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-17T13:07:14Z,2026-27,stevens-pass,2026-12-17T00:21:00Z,"Updated December 16, 2026 at 4:21 PM PST",42.0,106.0,78.0,198.0,0.0,0.0,1.0,2.0,4.0,10.0,40.0,101.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-17T13:07:14Z,2026-27,telluride,,"December 17, 2026 at 6:07am",32.0,81.3,83.0,210.8,0.0,0.0,0.0,0.0,2.0,5.1,7.0,17.8,Packed powder,false,,in,,2,17,17,149,
 2026-12-17T13:07:14Z,2026-27,vail,2026-12-17T12:37:00Z,"Updated December 17, 2026 at 5:37 AM MST",26.0,66.0,71.0,180.0,1.0,2.0,1.0,2.0,5.0,12.0,18.0,45.0,Snow Groomed,false,1,"in,cm",,,,,,
-2026-12-17T13:07:14Z,2026-27,winter-park,2026-12-17T12:10:01Z,2026-12-17T05:10:01-0700,22.0,56.0,66.0,168.0,0.0,0.0,0.0,0.0,3.0,8.0,14.0,36.0,Packed Powder,false,,"in,cm",mid,13,24,42,171,28
+2026-12-17T13:07:14Z,2026-27,winter-park,2026-12-17T12:10:01Z,2026-12-17T05:10:01-0700,22.0,56.0,66.0,168.0,0.0,0.0,0.0,0.0,3.0,8.0,14.0,36.0,Packed Powder,false,,"in,cm",mid,13,24,42,171,30
 2026-12-17T13:29:19Z,2026-27,kirkwood,2026-12-17T13:17:00Z,"Updated December 17, 2026 at 5:17 AM PST",29.0,73.0,88.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,52,"in,cm",,,,,,
 2026-12-17T13:29:19Z,2026-27,whistler-blackcomb,2026-12-17T13:11:00Z,"Updated December 17, 2026 at 5:11 AM PST",55.0,141.0,96.0,245.0,2.0,7.0,3.0,8.0,3.0,8.0,18.0,46.0,Snow Groomed,false,80,"in,cm",,,,,,
 2026-12-17T14:07:12Z,2026-27,attitash,2026-12-17T13:44:00Z,"Updated December 17, 2026 at 8:44 AM EST",0.0,0.0,2.0,5.0,2.0,5.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,0,"in,cm",,,,,,
@@ -1897,3 +1897,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-17T14:07:12Z,2026-27,mount-snow,2026-12-17T13:41:00Z,"Updated December 17, 2026 at 8:41 AM EST",0.0,0.0,7.0,17.0,2.0,5.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,0,"in,cm",,,,,,
 2026-12-17T14:07:12Z,2026-27,mount-sunapee,2026-12-17T13:33:00Z,"Updated December 17, 2026 at 8:33 AM EST",0.0,0.0,6.0,15.0,5.0,12.0,5.0,12.0,5.0,12.0,5.0,12.0,Early Season,false,87,"in,cm",,,,,,
 2026-12-17T14:07:12Z,2026-27,wildcat,2026-12-17T13:42:00Z,"Updated December 17, 2026 at 8:42 AM EST",12.0,30.0,6.0,15.0,6.0,15.0,6.0,15.0,6.0,15.0,6.0,15.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-17T15:07:12Z,2026-27,june-mountain,2026-12-17T14:23:57Z,2026-12-17T06:23:57-0800,0.0,0.0,33.0,84.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Obstacles Exist,false,,"in,cm",base,0,7,16,38,11
+2026-12-17T15:07:12Z,2026-27,mammoth,2026-12-17T14:24:54Z,2026-12-17T06:24:54-0800,40.0,102.0,69.0,175.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",mid,0,25,168,181,68
+2026-12-17T15:07:12Z,2026-27,mount-snow,2026-12-17T14:11:00Z,"Updated December 17, 2026 at 9:11 AM EST",18.0,45.0,7.0,17.0,2.0,5.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,0,"in,cm",,,,,,
+2026-12-17T15:07:12Z,2026-27,stevens-pass,2026-12-17T14:07:00Z,"Updated December 17, 2026 at 6:07 AM PST",45.0,114.0,82.0,208.0,4.0,10.0,5.0,12.0,8.0,20.0,44.0,111.0,Early Season,false,44,"in,cm",,,,,,
