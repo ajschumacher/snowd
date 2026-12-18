@@ -1942,3 +1942,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-18T05:07:15Z,2026-27,snow-valley,2026-12-18T04:28:26Z,2026-12-17T20:28:26-0800,12.0,30.0,12.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed,false,,"in,cm",base,0,10,6,32,6
 2026-12-18T07:07:16Z,2026-27,kitzsteinhorn,2026-12-17T23:00:00Z,"Dec 18, 2026",51.2,130.0,,,,,,,,,,,,true,,cm,,,,,,
 2026-12-18T07:07:16Z,2026-27,okemo,2026-12-17T18:59:00Z,"Updated December 17, 2026 at 1:59 PM EST",0.0,0.0,6.0,15.0,0.0,0.0,6.0,15.0,6.0,15.0,6.0,15.0,Snow Groomed,false,86,"in,cm",,,,,,
+2026-12-18T10:07:15Z,2026-27,stowe,2026-12-18T09:58:00Z,"Updated December 18, 2026 at 4:58 AM EST",12.0,30.0,20.0,50.0,0.0,0.0,1.0,2.0,2.0,5.0,3.0,7.0,Snow Groomed,false,85,"in,cm",,,,,,
+2026-12-18T10:07:15Z,2026-27,whistler-blackcomb,2026-12-17T21:55:00Z,"Updated December 17, 2026 at 1:55 PM PST",56.0,144.0,98.0,248.0,0.0,0.0,3.0,10.0,4.0,11.0,12.0,31.0,Snow Groomed,false,80,"in,cm",,,,,,
