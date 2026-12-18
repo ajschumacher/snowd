@@ -1989,3 +1989,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-18T16:22:28Z,2026-27,nakiska,2026-12-18T15:42:00Z,"DECEMBER 18, 2026 | 9:42am",20.5,52.0,34.6,88.0,1.6,4.0,1.6,4.0,1.6,4.0,2.8,7.0,Machine Groomed,true,,cm,,4,,17,,13
 2026-12-18T18:07:17Z,2026-27,mount-sunapee,2026-12-18T16:57:00Z,"Updated December 18, 2026 at 11:57 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,5.0,12.0,5.0,12.0,Early Season,false,87,"in,cm",,,,,,
 2026-12-18T19:07:27Z,2026-27,okemo,2026-12-17T18:59:00Z,"Updated December 17, 2026 at 1:59 PM EST",0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,6.0,15.0,6.0,15.0,Snow Groomed,false,86,"in,cm",,,,,,
+2026-12-18T20:39:48Z,2026-27,afton-alps,2026-12-18T19:59:00Z,"Updated December 18, 2026 at 1:59 PM CST",0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,Crusted,false,1000,"in,cm",,,,,,
+2026-12-18T20:39:48Z,2026-27,laurel-mountain,2026-12-16T19:24:00Z,"Updated December 16, 2026 at 2:24 PM EST",0.0,0.0,3.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.0,,false,587,"in,cm",,,,,,
