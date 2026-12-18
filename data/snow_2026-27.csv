@@ -1929,3 +1929,10 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-18T01:07:17Z,2026-27,hunter,2026-12-17T12:17:00Z,"Updated December 17, 2026 at 7:17 AM EST",0.0,0.0,2.0,5.0,0.0,0.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,73,"in,cm",,,,,,
 2026-12-18T01:07:17Z,2026-27,stevens-pass,2026-12-18T00:11:00Z,"Updated December 17, 2026 at 4:11 PM PST",45.0,114.0,83.0,210.0,5.0,12.0,5.0,12.0,6.0,15.0,44.0,111.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-18T01:07:17Z,2026-27,vail,2026-12-17T12:37:00Z,"Updated December 17, 2026 at 5:37 AM MST",26.0,66.0,71.0,180.0,0.0,0.0,1.0,2.0,5.0,12.0,18.0,45.0,Snow Groomed,false,1,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,attitash,2026-12-17T13:44:00Z,"Updated December 17, 2026 at 8:44 AM EST",0.0,0.0,2.0,5.0,0.0,0.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,0,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,mount-snow,2026-12-17T14:11:00Z,"Updated December 17, 2026 at 9:11 AM EST",18.0,45.0,7.0,17.0,0.0,0.0,2.0,5.0,2.0,5.0,2.0,5.0,Early Season,false,0,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,mount-sunapee,2026-12-17T13:33:00Z,"Updated December 17, 2026 at 8:33 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,5.0,12.0,5.0,12.0,5.0,12.0,Early Season,false,87,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,snowshoe,2026-12-18T01:47:30Z,2026-12-17T20:47:30-0500,0.0,0.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,5.0,Machine Groomed,false,,"in,cm",mid,2,13,4,61,0
+2026-12-18T02:07:11Z,2026-27,stevens-pass,2026-12-18T00:11:00Z,"Updated December 17, 2026 at 4:11 PM PST",45.0,114.0,83.0,210.0,1.0,2.0,5.0,12.0,6.0,15.0,44.0,111.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,whistler-blackcomb,2026-12-17T21:55:00Z,"Updated December 17, 2026 at 1:55 PM PST",56.0,144.0,98.0,248.0,1.0,3.0,3.0,10.0,4.0,11.0,12.0,31.0,Snow Groomed,false,80,"in,cm",,,,,,
+2026-12-18T02:07:11Z,2026-27,wildcat,2026-12-17T13:42:00Z,"Updated December 17, 2026 at 8:42 AM EST",12.0,30.0,6.0,15.0,0.0,0.0,6.0,15.0,6.0,15.0,6.0,15.0,Early Season,false,44,"in,cm",,,,,,
