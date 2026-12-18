@@ -1991,3 +1991,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-18T19:07:27Z,2026-27,okemo,2026-12-17T18:59:00Z,"Updated December 17, 2026 at 1:59 PM EST",0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,6.0,15.0,6.0,15.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-18T20:39:48Z,2026-27,afton-alps,2026-12-18T19:59:00Z,"Updated December 18, 2026 at 1:59 PM CST",0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,Crusted,false,1000,"in,cm",,,,,,
 2026-12-18T20:39:48Z,2026-27,laurel-mountain,2026-12-16T19:24:00Z,"Updated December 16, 2026 at 2:24 PM EST",0.0,0.0,3.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.0,,false,587,"in,cm",,,,,,
+2026-12-18T21:07:25Z,2026-27,soelden,,,45.7,116.0,,,,,,,,,,,,true,,cm,,28,31,,,
