@@ -2075,3 +2075,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-19T22:07:14Z,2026-27,stowe,2026-12-19T20:05:00Z,"Updated December 19, 2026 at 3:05 PM EST",12.0,30.0,22.0,55.0,0.0,0.0,2.0,5.0,2.0,5.0,4.0,10.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-19T22:07:14Z,2026-27,whistler-blackcomb,2026-12-19T13:08:00Z,"Updated December 19, 2026 at 5:08 AM PST",59.0,150.0,106.0,269.0,1.0,3.0,1.0,4.0,8.0,21.0,20.0,52.0,Snow Groomed,false,80,"in,cm",,,,,,
 2026-12-19T22:19:32Z,2026-27,whistler-blackcomb,2026-12-19T13:08:00Z,"Updated December 19, 2026 at 5:08 AM PST",59.0,150.0,106.0,269.0,1.0,3.0,1.0,3.0,8.0,21.0,20.0,52.0,Snow Groomed,false,80,"in,cm",,,,,,
+2026-12-19T23:07:18Z,2026-27,kitzsteinhorn,2026-12-19T23:00:00Z,"Dec 20, 2026",39.4,100.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-19T23:07:18Z,2026-27,rusutsu,2026-12-19T22:42:00Z,20/12/2026(Sun.) 7:42,15.7,40.0,57.9,147.0,,,5.9,15.0,,,,,Powder Snow,false,,cm,,,,,,
+2026-12-19T23:07:18Z,2026-27,schweitzer,2026-12-19T22:57:46Z,2026-12-19T14:57:46-0800,23.0,58.0,52.0,132.0,2.0,5.0,4.0,10.0,12.0,30.0,24.0,61.0,Packed Powder,false,,"in,cm",base,7,10,77,92,0
+2026-12-19T23:07:18Z,2026-27,whistler-blackcomb,2026-12-19T22:23:00Z,"Updated December 19, 2026 at 2:23 PM PST",58.0,149.0,106.0,269.0,1.0,3.0,1.0,3.0,8.0,21.0,20.0,52.0,Snow Groomed,false,80,"in,cm",,,,,,
