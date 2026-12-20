@@ -9644,7 +9644,6 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-20T17:07:22Z,2026-27,whistler-blackcomb,2026-12-21,12.0,12.0,-11.0,-11.0,Nil,,Nil,,A mix of sun and cloud.,Light,15.0
 2026-12-20T17:07:22Z,2026-27,whistler-blackcomb,2026-12-22,14.0,6.0,-10.0,-14.0,Nil,,Nil,,A mix of sun and cloud.,Calm,10.0
 2026-12-20T18:07:15Z,2026-27,alpine-valley-oh,2026-12-24,54.0,25.0,12.0,-4.0,0,0,0,0,Windy,SW,15.15
-2026-12-20T18:07:15Z,2026-27,attitash,2026-12-20,29.0,17.0,-2.0,-8.0,0,0,0,0,Partly Cloudy,NW,1.4
 2026-12-20T18:07:15Z,2026-27,attitash,2026-12-24,50.0,36.0,10.0,2.0,0,0,0,0,Rain,SE,3.73
 2026-12-20T18:07:15Z,2026-27,crested-butte,2026-12-21,34.0,22.0,1.0,-6.0,0-1,3-5,0-2,7-12,Windy,WSW,7.99
 2026-12-20T18:07:15Z,2026-27,crested-butte,2026-12-22,22.0,1.0,-6.0,-17.0,1-2,0,2-5,0,Snow,NNW,5.22
@@ -9817,3 +9816,4 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-20T22:34:07Z,2026-27,whistler-blackcomb,2026-12-25,21.0,17.0,-6.0,-8.0,5,,15,,Periods of snow.,Light,15.0
 2026-12-20T22:34:07Z,2026-27,whistler-blackcomb,2026-12-26,32.0,23.0,0.0,-5.0,3,,8,,Flurries.,Calm,10.0
 2026-12-20T22:34:07Z,2026-27,whistler-blackcomb,2026-12-27,23.0,19.0,-5.0,-7.0,8,,22,,Snow.,Light,20.0
+2026-12-20T23:07:14Z,2026-27,attitash,2026-12-20,30.0,17.0,-1.0,-8.0,,0,,0,Partly Cloudy,NW,1.32
