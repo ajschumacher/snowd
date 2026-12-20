@@ -2124,3 +2124,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-20T13:07:17Z,2026-27,schweitzer,2026-12-20T12:38:20Z,2026-12-20T04:38:20-0800,23.0,58.0,52.0,132.0,0.0,0.0,2.0,5.0,6.0,15.0,22.0,56.0,Machine Groomed,false,,"in,cm",base,7,10,77,92,25
 2026-12-20T13:07:17Z,2026-27,solitude,2026-12-20T12:46:16Z,2026-12-20T05:46:16-0700,36.0,91.0,99.0,251.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,13.0,Variable Conditions,false,,"in,cm",mid,7,9,56,82,11
 2026-12-20T13:07:17Z,2026-27,vail,2026-12-20T12:33:00Z,"Updated December 20, 2026 at 5:33 AM MST",24.0,61.0,71.0,180.0,0.0,0.0,0.0,0.0,0.0,0.0,10.0,25.0,Snow Groomed,false,1,"in,cm",,,,,,
+2026-12-20T13:33:45Z,2026-27,kirkwood,2026-12-20T13:08:00Z,"Updated December 20, 2026 at 5:08 AM PST",28.0,71.0,88.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable,false,52,"in,cm",,,,,,
+2026-12-20T13:33:45Z,2026-27,stevens-pass,2026-12-20T02:54:00Z,"Updated December 19, 2026 at 6:54 PM PST",67.0,170.0,115.0,292.0,3.0,7.0,3.0,7.0,26.0,66.0,56.0,142.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-20T13:33:45Z,2026-27,whistler-blackcomb,2026-12-20T13:03:00Z,"Updated December 20, 2026 at 5:03 AM PST",59.0,150.0,106.0,270.0,0.0,1.0,0.0,1.0,2.0,5.0,19.0,50.0,Snow Groomed,false,80,"in,cm",,,,,,
