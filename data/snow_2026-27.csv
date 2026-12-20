@@ -2084,3 +2084,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-20T00:07:15Z,2026-27,soelden,,,46.5,118.0,,,,,,,,,,,,true,,cm,,28,31,,,
 2026-12-20T00:07:15Z,2026-27,stevens-pass,2026-12-19T12:11:00Z,"Updated December 19, 2026 at 4:11 AM PST",68.0,172.0,112.0,284.0,0.0,0.0,19.0,48.0,30.0,76.0,56.0,142.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-20T00:07:15Z,2026-27,telluride,,"December 19, 2026 at 5:07pm",28.0,71.1,83.0,210.8,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.6,Packed powder,false,,in,,2,17,48,149,
+2026-12-20T01:07:14Z,2026-27,crystal-mountain-wa,2026-12-20T00:54:00Z,2026-12-19T16:54:00-0800,61.0,155.0,93.0,236.0,14.0,36.0,16.0,41.0,18.0,46.0,0.0,0.0,Powder,false,,"in,cm",mid,9,11,50,85,23
+2026-12-20T01:07:14Z,2026-27,stevens-pass,2026-12-19T12:11:00Z,"Updated December 19, 2026 at 4:11 AM PST",68.0,172.0,112.0,284.0,0.0,0.0,19.0,48.0,29.0,73.0,56.0,142.0,Early Season,false,44,"in,cm",,,,,,
