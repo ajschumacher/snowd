@@ -2312,7 +2312,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-22T23:07:17Z,2026-27,wildcat,2026-12-21T23:00:00Z,"Updated December 21, 2026 at 6:00 PM EST",12.0,30.0,11.0,27.0,0.0,0.0,0.0,0.0,5.0,12.0,11.0,27.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-23T00:07:15Z,2026-27,crystal-mountain-wa,2026-12-23T00:04:10Z,2026-12-22T16:04:10-0800,81.0,206.0,129.0,328.0,1.0,3.0,10.0,25.0,32.0,81.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,8,11,56,85,28
 2026-12-23T00:07:15Z,2026-27,nakiska,2026-12-22T23:12:00Z,"DECEMBER 22, 2026 | 5:12pm",26.8,68.0,42.5,108.0,0.0,0.0,0.0,0.0,2.0,5.0,9.4,24.0,Machine Groomed,true,,cm,,4,,22,,15
-2026-12-23T00:07:15Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,new powder,true,,cm,,,,,,
+2026-12-23T00:07:15Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
 2026-12-23T00:07:15Z,2026-27,soelden,,,55.5,141.0,,,,,,,,,,,,true,,cm,,28,31,,,
 2026-12-23T00:07:15Z,2026-27,stevens-pass,2026-12-22T13:19:00Z,"Updated December 22, 2026 at 5:19 AM PST",72.0,182.0,132.0,335.0,6.0,15.0,6.0,15.0,13.0,33.0,55.0,139.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-23T00:07:15Z,2026-27,telluride,,"December 22, 2026 at 5:07pm",33.0,83.8,90.0,228.6,7.0,17.8,7.0,17.8,7.0,17.8,9.0,22.9,Packed powder,false,,in,,2,17,59,149,
