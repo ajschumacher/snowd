@@ -2324,3 +2324,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-23T01:07:16Z,2026-27,stevens-pass,2026-12-23T00:15:00Z,"Updated December 22, 2026 at 4:15 PM PST",70.0,177.0,132.0,335.0,0.0,0.0,6.0,15.0,13.0,33.0,55.0,139.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-23T01:07:16Z,2026-27,vail,2026-12-22T12:35:00Z,"Updated December 22, 2026 at 5:35 AM MST",29.0,73.0,77.0,195.0,0.0,0.0,6.0,15.0,6.0,15.0,11.0,27.0,Powder,false,1,"in,cm",,,,,,
 2026-12-23T02:07:26Z,2026-27,okemo,2026-12-22T13:39:00Z,"Updated December 22, 2026 at 8:39 AM EST",0.0,0.0,8.0,20.0,0.0,0.0,1.0,2.0,2.0,5.0,8.0,20.0,Snow Groomed,false,86,"in,cm",,,,,,
+2026-12-23T02:36:12Z,2026-27,northstar,2026-12-22T14:28:00Z,"Updated December 22, 2026 at 6:28 AM PST",29.0,73.0,92.0,233.0,0.0,0.0,2.0,5.0,13.0,33.0,13.0,33.0,Variable,true,51,"in,cm",,,,,,
