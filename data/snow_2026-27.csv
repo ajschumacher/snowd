@@ -2413,3 +2413,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-24T11:07:16Z,2026-27,stratton,2026-12-24T11:04:45Z,2026-12-24T06:04:45-0500,10.0,25.0,17.0,43.0,0.0,0.0,0.0,0.0,6.0,15.0,10.0,25.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,0,14,0,99,0
 2026-12-24T11:07:16Z,2026-27,tremblant,2026-12-24T10:45:06Z,2026-12-24T05:45:06-0500,0.0,0.0,16.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,10,15,26,103,26
 2026-12-24T11:07:16Z,2026-27,whistler-blackcomb,2026-12-23T22:26:00Z,"Updated December 23, 2026 at 2:26 PM PST",58.0,149.0,108.0,275.0,0.0,0.0,1.0,4.0,1.0,4.0,14.0,36.0,Snow Groomed,false,80,"in,cm",,,,,,
+2026-12-24T11:42:41Z,2026-27,sugarbush,2026-12-24T11:40:42Z,2026-12-24T06:40:42-0500,14.0,36.0,29.0,74.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Wet Snow,false,,"in,cm",mid,3,16,13,111,11
