@@ -2465,3 +2465,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-24T18:57:37Z,2026-27,kirkwood,2026-12-24T14:13:00Z,"Updated December 24, 2026 at 6:13 AM PST",39.0,99.0,111.0,281.0,0.0,0.0,0.0,0.0,0.0,0.0,23.0,58.0,Variable,false,52,"in,cm",,,,,,
 2026-12-24T19:07:15Z,2026-27,okemo,2026-12-22T13:39:00Z,"Updated December 22, 2026 at 8:39 AM EST",0.0,0.0,8.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,5.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-24T19:07:15Z,2026-27,soelden,,,61.4,156.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-24T20:07:37Z,2026-27,liberty,2026-12-24T19:12:00Z,"Updated December 24, 2026 at 2:12 PM EST",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,false,206,"in,cm",,,,,,
+2026-12-24T20:07:37Z,2026-27,soelden,,,63.0,160.0,,,,,,,,,,,,true,,cm,,16,31,,,
