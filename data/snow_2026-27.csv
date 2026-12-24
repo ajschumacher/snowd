@@ -2392,3 +2392,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-23T23:07:15Z,2026-27,schweitzer,2026-12-23T22:54:06Z,2026-12-23T14:54:06-0800,28.0,71.0,69.0,175.0,0.0,0.0,0.0,0.0,1.0,3.0,30.0,76.0,Packed Powder,false,,"in,cm",base,7,10,77,92,0
 2026-12-23T23:07:15Z,2026-27,whistler-blackcomb,2026-12-23T22:26:00Z,"Updated December 23, 2026 at 2:26 PM PST",58.0,149.0,108.0,275.0,1.0,4.0,1.0,4.0,1.0,4.0,14.0,36.0,Snow Groomed,false,80,"in,cm",,,,,,
 2026-12-23T23:15:09Z,2026-27,wildcat,2026-12-21T23:00:00Z,"Updated December 21, 2026 at 6:00 PM EST",12.0,30.0,11.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,27.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-24T00:07:33Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
+2026-12-24T00:07:33Z,2026-27,soelden,,,54.7,139.0,,,,,,,,,,,,true,,cm,,28,31,,,
+2026-12-24T00:07:33Z,2026-27,telluride,,"December 23, 2026 at 5:07pm",35.0,88.9,92.0,233.7,2.0,5.1,2.0,5.1,9.0,22.9,9.0,22.9,Powder,false,,in,,2,17,48,149,
