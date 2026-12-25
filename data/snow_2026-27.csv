@@ -2479,3 +2479,10 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-25T00:07:17Z,2026-27,stevens-pass,2026-12-24T12:44:00Z,"Updated December 24, 2026 at 4:44 AM PST",71.0,180.0,136.0,345.0,0.0,0.0,3.0,7.0,4.0,10.0,54.0,137.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-25T00:07:17Z,2026-27,telluride,,"December 24, 2026 at 5:07pm",34.0,86.4,93.0,236.2,1.0,2.5,1.0,2.5,3.0,7.6,10.0,25.4,Packed powder,false,,in,,2,17,49,149,
 2026-12-25T00:07:17Z,2026-27,whistler-blackcomb,2026-12-24T22:31:00Z,"Updated December 24, 2026 at 2:31 PM PST",72.0,184.0,121.0,309.0,0.0,1.0,13.0,34.0,15.0,38.0,23.0,60.0,Packed Powder,false,80,"in,cm",,,,,,
+2026-12-25T01:07:16Z,2026-27,beaver-creek,2026-12-24T12:33:00Z,"Updated December 24, 2026 at 5:33 AM MST",25.0,63.0,70.0,177.0,0.0,0.0,1.0,2.0,3.0,7.0,9.0,22.0,Snow Groomed,false,2,"in,cm",,,,,,
+2026-12-25T01:07:16Z,2026-27,breckenridge,2026-12-24T12:42:00Z,"Updated December 24, 2026 at 5:42 AM MST",21.0,53.0,56.0,142.0,0.0,0.0,1.0,2.0,3.0,7.0,9.0,22.0,Variable,false,4,"in,cm",,,,,,
+2026-12-25T01:07:16Z,2026-27,keystone,2026-12-24T12:49:00Z,"Updated December 24, 2026 at 5:49 AM MST",19.0,48.0,71.0,180.0,0.0,0.0,1.0,2.0,3.0,7.0,7.0,17.0,Variable,false,3,"in,cm",,,,,,
+2026-12-25T01:07:16Z,2026-27,palisades-tahoe,2026-12-25T00:12:12Z,2026-12-24T16:12:12-0800,40.0,102.0,105.0,267.0,0.0,0.0,0.0,0.0,0.0,0.0,17.0,43.0,Machine Groomed Packed Powder,false,,"in,cm",mid,20,39,116,296,33
+2026-12-25T01:07:16Z,2026-27,soelden,,,63.0,160.0,,,,,,,,,,,,true,,cm,,16,31,,,
+2026-12-25T01:07:16Z,2026-27,stevens-pass,2026-12-24T12:44:00Z,"Updated December 24, 2026 at 4:44 AM PST",71.0,180.0,136.0,345.0,0.0,0.0,3.0,7.0,4.0,10.0,53.0,134.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-25T01:07:16Z,2026-27,vail,2026-12-24T12:32:00Z,"Updated December 24, 2026 at 5:32 AM MST",29.0,73.0,81.0,205.0,0.0,0.0,2.0,5.0,4.0,10.0,10.0,25.0,Snow Groomed,false,1,"in,cm",,,,,,
