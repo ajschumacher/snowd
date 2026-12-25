@@ -2545,3 +2545,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-25T18:07:20Z,2026-27,soelden,,,66.1,168.0,,,,,,,,,,,,true,,cm,,8,31,,,
 2026-12-25T19:07:16Z,2026-27,sugarbush,2026-12-25T19:03:57Z,2026-12-25T14:03:57-0500,14.0,36.0,32.0,81.0,0.0,0.0,1.0,3.0,1.0,3.0,0.0,0.0,Machine Groomed Frozen Granular,false,,"in,cm",mid,5,16,17,111,16
 2026-12-25T20:07:15Z,2026-27,hidden-valley-pa,2026-12-25T19:32:00Z,"Updated December 25, 2026 at 2:32 PM EST",0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,,false,586,"in,cm",,,,,,
+2026-12-25T20:39:55Z,2026-27,soelden,,,65.0,165.0,,,,,,,,,,,,true,,cm,,8,31,,,
+2026-12-25T20:39:55Z,2026-27,stowe,2026-12-25T20:06:00Z,"Updated December 25, 2026 at 3:06 PM EST",12.0,30.0,30.0,76.0,1.0,2.0,1.0,2.0,1.0,2.0,10.0,25.0,Snow Groomed,false,85,"in,cm",,,,,,
