@@ -2552,3 +2552,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-25T22:07:16Z,2026-27,laurel-mountain,2026-12-18T21:29:00Z,"Updated December 18, 2026 at 4:29 PM EST",0.0,0.0,4.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,false,587,"in,cm",,,,,,
 2026-12-25T22:07:16Z,2026-27,rusutsu,2026-12-25T22:06:00Z,26/12/2026(Sat.) 7:06,17.7,45.0,72.0,183.0,,,7.1,18.0,,,,,Powder Snow,false,,cm,,,,,,
 2026-12-25T22:07:16Z,2026-27,schweitzer,2026-12-25T21:50:52Z,2026-12-25T13:50:52-0800,36.0,91.0,80.0,203.0,1.0,3.0,5.0,13.0,11.0,28.0,32.0,81.0,New natural snow,false,,"in,cm",base,7,10,78,92,0
+2026-12-25T23:07:30Z,2026-27,kitzsteinhorn,2026-12-25T23:00:00Z,"Dec 26, 2026",72.8,185.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-25T23:07:30Z,2026-27,whistler-blackcomb,2026-12-25T22:03:00Z,"Updated December 25, 2026 at 2:03 PM PST",76.0,194.0,130.0,330.0,8.0,21.0,8.0,21.0,21.0,55.0,25.0,63.0,Packed Powder,false,80,"in,cm",,,,,,
