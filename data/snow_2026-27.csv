@@ -2567,4 +2567,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-26T03:07:18Z,2026-27,northstar,2026-12-25T14:30:00Z,"Updated December 25, 2026 at 6:30 AM PST",20.0,50.0,98.0,248.0,0.0,0.0,6.0,15.0,6.0,15.0,19.0,48.0,Variable,true,51,"in,cm",,,,,,
 2026-12-26T04:07:15Z,2026-27,nakiska,2026-12-26T03:26:00Z,"DECEMBER 25, 2026 | 9:26pm",24.8,63.0,42.5,108.0,0.0,0.0,0.0,0.0,0.0,0.0,7.5,19.0,Machine Groomed,true,,cm,,4,,31,,18
 2026-12-26T06:07:14Z,2026-27,afton-alps,2026-12-25T17:10:00Z,"Updated December 25, 2026 at 11:10 AM CST",0.0,0.0,9.0,22.0,0.0,0.0,3.0,7.0,8.0,20.0,8.0,20.0,Fresh,false,1000,"in,cm",,,,,,
-2026-12-26T06:07:14Z,2026-27,soelden,,,63.8,162.0,,,,,,,,,,,,true,,cm,,12,31,,,
+2026-12-26T06:07:14Z,2026-27,soelden,,,63.8,162.0,,,,,,,,,,,,true,,cm,,16,31,,,
