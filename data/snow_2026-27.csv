@@ -2559,3 +2559,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-26T00:07:17Z,2026-27,soelden,,,65.0,165.0,,,,,,,,,,,,true,,cm,,8,31,,,
 2026-12-26T00:07:17Z,2026-27,telluride,,"December 25, 2026 at 5:07pm",31.0,78.7,93.0,236.2,0.0,0.0,0.0,0.0,1.0,2.5,10.0,25.4,Packed powder,false,,in,,1,17,63,149,
 2026-12-26T00:07:17Z,2026-27,whistler-blackcomb,2026-12-25T22:03:00Z,"Updated December 25, 2026 at 2:03 PM PST",76.0,194.0,130.0,330.0,2.0,5.0,8.0,21.0,21.0,55.0,25.0,63.0,Packed Powder,false,80,"in,cm",,,,,,
+2026-12-26T01:07:16Z,2026-27,hunter,2026-12-25T12:43:00Z,"Updated December 25, 2026 at 7:43 AM EST",18.0,45.0,3.0,7.0,0.0,0.0,1.0,2.0,1.0,2.0,1.0,2.0,Early Season,false,73,"in,cm",,,,,,
+2026-12-26T01:07:16Z,2026-27,keystone,2026-12-25T12:38:00Z,"Updated December 25, 2026 at 5:38 AM MST",20.0,50.0,72.0,182.0,0.0,0.0,1.0,2.0,2.0,5.0,8.0,20.0,Variable,false,3,"in,cm",,,,,,
+2026-12-26T01:07:16Z,2026-27,stevens-pass,2026-12-26T00:13:00Z,"Updated December 25, 2026 at 4:13 PM PST",78.0,198.0,146.0,370.0,2.0,5.0,3.0,7.0,13.0,33.0,53.0,134.0,Early Season,false,44,"in,cm",,,,,,
