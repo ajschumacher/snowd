@@ -2563,3 +2563,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-26T01:07:16Z,2026-27,keystone,2026-12-25T12:38:00Z,"Updated December 25, 2026 at 5:38 AM MST",20.0,50.0,72.0,182.0,0.0,0.0,1.0,2.0,2.0,5.0,8.0,20.0,Variable,false,3,"in,cm",,,,,,
 2026-12-26T01:07:16Z,2026-27,stevens-pass,2026-12-26T00:13:00Z,"Updated December 25, 2026 at 4:13 PM PST",78.0,198.0,146.0,370.0,2.0,5.0,3.0,7.0,13.0,33.0,53.0,134.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-26T02:07:20Z,2026-27,kirkwood,2026-12-25T13:31:00Z,"Updated December 25, 2026 at 5:31 AM PST",39.0,99.0,116.0,294.0,0.0,0.0,5.0,12.0,5.0,12.0,28.0,71.0,Fresh,false,52,"in,cm",,,,,,
+2026-12-26T03:07:18Z,2026-27,heavenly,2026-12-25T14:49:00Z,"Updated December 25, 2026 at 6:49 AM PST",29.0,73.0,82.0,208.0,0.0,0.0,1.0,2.0,1.0,2.0,22.0,55.0,Powder,false,50,"in,cm",,,,,,
+2026-12-26T03:07:18Z,2026-27,northstar,2026-12-25T14:30:00Z,"Updated December 25, 2026 at 6:30 AM PST",20.0,50.0,98.0,248.0,0.0,0.0,6.0,15.0,6.0,15.0,19.0,48.0,Variable,true,51,"in,cm",,,,,,
