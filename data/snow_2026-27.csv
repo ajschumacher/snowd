@@ -2635,3 +2635,8 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-26T23:07:16Z,2026-27,whistler-blackcomb,2026-12-26T22:04:00Z,"Updated December 26, 2026 at 2:04 PM PST",78.0,199.0,135.0,343.0,5.0,13.0,5.0,13.0,13.0,34.0,28.0,73.0,Packed Powder,false,80,"in,cm",,,,,,
 2026-12-26T23:47:00Z,2026-27,breckenridge,2026-12-26T11:39:00Z,"Updated December 26, 2026 at 4:39 AM MST",21.0,53.0,58.0,147.0,0.0,0.0,2.0,5.0,2.0,5.0,11.0,27.0,Variable,false,4,"in,cm",,,,,,
 2026-12-26T23:47:00Z,2026-27,stevens-pass,2026-12-26T23:35:00Z,"Updated December 26, 2026 at 3:35 PM PST",83.0,210.0,154.0,391.0,8.0,20.0,10.0,25.0,17.0,43.0,38.0,96.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-27T00:07:35Z,2026-27,crystal-mountain-wa,2026-12-27T00:01:09Z,2026-12-26T16:01:09-0800,79.0,201.0,148.0,376.0,1.0,3.0,1.0,3.0,11.0,28.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,9,11,81,85,34
+2026-12-27T00:07:35Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
+2026-12-27T00:07:35Z,2026-27,soelden,,,62.6,159.0,,,,,,,,,,,,true,,cm,,20,31,,,
+2026-12-27T00:07:35Z,2026-27,stevens-pass,2026-12-26T23:35:00Z,"Updated December 26, 2026 at 3:35 PM PST",83.0,210.0,154.0,391.0,8.0,20.0,10.0,25.0,11.0,27.0,38.0,96.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-27T00:07:35Z,2026-27,telluride,,"December 26, 2026 at 5:07pm",32.0,81.3,95.0,241.3,2.0,5.1,2.0,5.1,2.0,5.1,12.0,30.5,Powder,false,,in,,2,17,66,149,
