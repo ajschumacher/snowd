@@ -2746,3 +2746,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-28T11:53:58Z,2026-27,stratton,2026-12-28T11:39:21Z,2026-12-28T06:39:21-0500,10.0,25.0,18.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,18.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,8,14,25,99,25
 2026-12-28T11:53:58Z,2026-27,sugarbush,2026-12-28T11:35:16Z,2026-12-28T06:35:16-0500,14.0,36.0,32.0,81.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Machine Groomed Frozen Granular,false,,"in,cm",mid,6,16,18,111,17
 2026-12-28T11:53:58Z,2026-27,whistler-blackcomb,2026-12-28T11:28:00Z,"Updated December 28, 2026 at 3:28 AM PST",78.0,200.0,143.0,364.0,0.0,2.0,8.0,21.0,13.0,34.0,36.0,93.0,Packed Powder,false,80,"in,cm",,,,,,
+2026-12-28T12:07:18Z,2026-27,winter-park,2026-12-28T12:01:38Z,2026-12-28T05:01:38-0700,25.0,64.0,79.0,201.0,0.0,0.0,0.0,0.0,1.0,3.0,13.0,33.0,Packed Powder,false,,"in,cm",mid,21,24,81,171,49
