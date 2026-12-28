@@ -2791,3 +2791,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-28T20:07:18Z,2026-27,stowe,2026-12-28T09:57:00Z,"Updated December 28, 2026 at 4:57 AM EST",12.0,30.0,31.0,78.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,10.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-28T21:07:16Z,2026-27,stowe,2026-12-28T20:11:00Z,"Updated December 28, 2026 at 3:11 PM EST",12.0,30.0,32.0,81.0,1.0,2.0,1.0,2.0,1.0,2.0,5.0,12.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-28T22:07:15Z,2026-27,hidden-valley-pa,2026-12-28T21:37:00Z,"Updated December 28, 2026 at 4:37 PM EST",8.0,20.0,11.0,27.0,5.0,12.0,5.0,12.0,5.0,12.0,5.0,12.0,Snow Groomed,false,586,"in,cm",,,,,,
+2026-12-28T22:43:52Z,2026-27,whistler-blackcomb,2026-12-28T22:08:00Z,"Updated December 28, 2026 at 2:08 PM PST",78.0,199.0,145.0,369.0,2.0,7.0,2.0,7.0,10.0,26.0,38.0,98.0,Packed Powder,false,80,"in,cm",,,,,,
