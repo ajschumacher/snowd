@@ -2726,3 +2726,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-28T02:57:18Z,2026-27,heavenly,2026-12-27T14:44:00Z,"Updated December 27, 2026 at 6:44 AM PST",34.0,86.0,90.0,228.0,0.0,0.0,8.0,20.0,8.0,20.0,30.0,76.0,Powder,false,50,"in,cm",,,,,,
 2026-12-28T03:07:21Z,2026-27,northstar,2026-12-27T14:56:00Z,"Updated December 27, 2026 at 6:56 AM PST",20.0,50.0,118.0,299.0,0.0,0.0,20.0,50.0,20.0,50.0,39.0,99.0,Variable,true,51,"in,cm",,,,,,
 2026-12-28T04:07:16Z,2026-27,stevens-pass,2026-12-28T03:30:00Z,"Updated December 27, 2026 at 7:30 PM PST",84.0,213.0,161.0,408.0,2.0,5.0,7.0,17.0,15.0,38.0,42.0,106.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-28T05:07:15Z,2026-27,soelden,,,63.4,161.0,,,,,,,,,,,,true,,cm,,28,31,,,
