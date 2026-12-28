@@ -2722,3 +2722,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-28T01:07:19Z,2026-27,crystal-mountain-wa,2026-12-28T01:04:35Z,2026-12-27T17:04:35-0800,86.0,218.0,160.0,406.0,5.0,13.0,12.0,30.0,13.0,33.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,11,11,81,85,35
 2026-12-28T01:07:19Z,2026-27,stevens-pass,2026-12-27T13:50:00Z,"Updated December 27, 2026 at 5:50 AM PST",86.0,218.0,159.0,403.0,0.0,0.0,5.0,12.0,13.0,33.0,40.0,101.0,Early Season,false,44,"in,cm",,,,,,
 2026-12-28T01:07:19Z,2026-27,whistler-blackcomb,2026-12-27T22:04:00Z,"Updated December 27, 2026 at 2:04 PM PST",78.0,199.0,142.0,362.0,1.0,3.0,7.0,19.0,12.0,32.0,36.0,91.0,Packed Powder,false,80,"in,cm",,,,,,
+2026-12-28T02:07:16Z,2026-27,kirkwood,2026-12-27T13:36:00Z,"Updated December 27, 2026 at 5:36 AM PST",52.0,132.0,136.0,345.0,0.0,0.0,18.0,45.0,20.0,50.0,48.0,121.0,Powder,false,52,"in,cm",,,,,,
