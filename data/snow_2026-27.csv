@@ -2878,3 +2878,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-29T22:07:16Z,2026-27,afton-alps,2026-12-29T21:47:00Z,"Updated December 29, 2026 at 3:47 PM CST",0.0,0.0,9.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,20.0,Crusted,false,1000,"in,cm",,,,,,
 2026-12-29T22:07:16Z,2026-27,hidden-valley-pa,2026-12-29T11:34:00Z,"Updated December 29, 2026 at 6:34 AM EST",8.0,20.0,12.0,30.0,1.0,2.0,1.0,2.0,6.0,15.0,6.0,15.0,Snow Groomed,false,586,"in,cm",,,,,,
 2026-12-29T22:07:16Z,2026-27,stowe,2026-12-29T20:17:00Z,"Updated December 29, 2026 at 3:17 PM EST",12.0,30.0,37.0,94.0,3.0,7.0,5.0,12.0,6.0,15.0,8.0,20.0,Snow Groomed,false,85,"in,cm",,,,,,
+2026-12-29T23:07:15Z,2026-27,kitzsteinhorn,2026-12-29T23:00:00Z,"Dec 30, 2026",76.8,195.0,,,,,,,,,,,,true,,cm,,,,,,
+2026-12-29T23:07:15Z,2026-27,rusutsu,2026-12-29T22:35:00Z,30/12/2026(Wed.) 7:35,23.6,60.0,94.5,240.0,,,7.9,20.0,,,,,Powder Snow,false,,cm,,,,,,
+2026-12-29T23:07:15Z,2026-27,whistler-blackcomb,2026-12-29T22:06:00Z,"Updated December 29, 2026 at 2:06 PM PST",82.0,210.0,154.0,393.0,9.0,24.0,9.0,24.0,12.0,31.0,48.0,122.0,Packed Powder,false,80,"in,cm",,,,,,
