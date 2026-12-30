@@ -2882,7 +2882,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-29T23:07:15Z,2026-27,rusutsu,2026-12-29T22:35:00Z,30/12/2026(Wed.) 7:35,23.6,60.0,94.5,240.0,,,7.9,20.0,,,,,Powder Snow,false,,cm,,,,,,
 2026-12-29T23:07:15Z,2026-27,whistler-blackcomb,2026-12-29T22:06:00Z,"Updated December 29, 2026 at 2:06 PM PST",82.0,210.0,154.0,393.0,9.0,24.0,9.0,24.0,12.0,31.0,48.0,122.0,Packed Powder,false,80,"in,cm",,,,,,
 2026-12-30T00:07:18Z,2026-27,hidden-valley-pa,2026-12-29T11:34:00Z,"Updated December 29, 2026 at 6:34 AM EST",8.0,20.0,12.0,30.0,0.0,0.0,1.0,2.0,6.0,15.0,6.0,15.0,Snow Groomed,false,586,"in,cm",,,,,,
-2026-12-30T00:07:18Z,2026-27,schweitzer,2026-12-29T23:14:54Z,2026-12-29T15:14:54-0800,38.0,97.0,91.0,231.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,56.0,Machine Groomed Packed Powder,false,,"in,cm",base,9,10,91,92,0
+2026-12-30T00:07:18Z,2026-27,schweitzer,2026-12-29T23:14:54Z,2026-12-29T15:14:54-0800,38.0,97.0,91.0,231.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,56.0,Machine Groomed Packed Powder,false,,"in,cm",base,9,10,91,92,14
 2026-12-30T00:07:18Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
 2026-12-30T00:07:18Z,2026-27,soelden,,,61.8,157.0,,,,,,,,,,,,true,,cm,,29,31,,,
 2026-12-30T00:07:18Z,2026-27,stevens-pass,2026-12-30T00:00:00Z,"Updated December 29, 2026 at 4:00 PM PST",78.0,198.0,162.0,411.0,0.0,0.0,0.0,0.0,1.0,2.0,30.0,76.0,Early Season,false,44,"in,cm",,,,,,
@@ -2902,3 +2902,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T05:07:19Z,2026-27,mount-sunapee,2026-12-29T16:36:00Z,"Updated December 29, 2026 at 11:36 AM EST",12.0,30.0,12.0,30.0,0.0,0.0,3.0,7.0,3.0,7.0,3.0,7.0,Early Season,false,87,"in,cm",,,,,,
 2026-12-30T06:07:18Z,2026-27,deer-valley,2026-12-30T05:37:51Z,2026-12-29T22:37:51-0700,26.0,66.0,66.0,168.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,New natural snow,false,,"in,cm",mid,27,32,116,209,62
 2026-12-30T08:07:17Z,2026-27,okemo,2026-12-29T19:39:00Z,"Updated December 29, 2026 at 2:39 PM EST",0.0,0.0,12.0,30.0,0.0,0.0,4.0,10.0,4.0,10.0,4.0,10.0,Snow Groomed,false,86,"in,cm",,,,,,
+2026-12-30T09:07:15Z,2026-27,stowe,2026-12-29T20:17:00Z,"Updated December 29, 2026 at 3:17 PM EST",12.0,30.0,37.0,94.0,0.0,0.0,5.0,12.0,6.0,15.0,8.0,20.0,Snow Groomed,false,85,"in,cm",,,,,,
