@@ -11769,8 +11769,6 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-30T02:07:27Z,2026-27,northstar,2026-12-29,32.0,26.0,0.0,-4.0,,,,,Snow,S,11.31
 2026-12-30T03:07:16Z,2026-27,stevens-pass,2026-12-29,31.0,27.0,-1.0,-3.0,,,,,Cloudy,ESE,7.66
 2026-12-30T05:07:19Z,2026-27,whistler-blackcomb,2026-12-29,32.0,21.0,0.0,-6.0,5,,14,,Periods of snow.,Moderate,30.0
-2026-12-30T11:07:16Z,2026-27,hidden-valley-pa,2027-01-02,31.0,25.0,-1.0,-4.0,0-1,0-1,0-2,0-2,Cloudy,NW,10.0
-2026-12-30T11:07:16Z,2026-27,whistler-blackcomb,2027-01-01,19.0,17.0,-7.0,-8.0,3,,9,,Flurries.,Light,20.0
 2026-12-30T12:07:17Z,2026-27,alpine-valley-oh,2027-01-03,37.0,26.0,3.0,-3.0,0,0,0,0,Clear,E,3.95
 2026-12-30T12:07:17Z,2026-27,attitash,2026-12-30,31.0,24.0,-1.0,-5.0,0,0,0,0,Cloudy,W,6.58
 2026-12-30T12:07:17Z,2026-27,attitash,2027-01-03,34.0,20.0,1.0,-7.0,0,0,0,0,Clear,WNW,3.37
@@ -11947,3 +11945,5 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2026-12-30T16:41:55Z,2026-27,whistler-blackcomb,2027-01-04,23.0,17.0,-5.0,-8.0,6,,17,,Periods of snow.,Calm,10.0
 2026-12-30T16:41:55Z,2026-27,whistler-blackcomb,2027-01-05,24.0,19.0,-4.0,-7.0,5,,15,,Periods of snow.,Calm,10.0
 2026-12-30T16:41:55Z,2026-27,whistler-blackcomb,2027-01-06,26.0,23.0,-3.0,-5.0,4,,11,,Flurries.,Light,15.0
+2026-12-30T17:07:19Z,2026-27,hidden-valley-pa,2027-01-02,32.0,24.0,0.0,-5.0,0-1,0-1,0-2,0-2,Cloudy,NW,10.55
+2026-12-30T17:07:19Z,2026-27,whistler-blackcomb,2027-01-01,21.0,17.0,-6.0,-8.0,3,,9,,Flurries.,Light,20.0
