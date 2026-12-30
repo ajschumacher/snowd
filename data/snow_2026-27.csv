@@ -2900,7 +2900,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T04:07:32Z,2026-27,laurel-mountain,2026-12-29T15:57:00Z,"Updated December 29, 2026 at 10:57 AM EST",0.0,0.0,10.0,25.0,0.0,0.0,3.0,7.0,6.0,15.0,6.0,15.0,,false,587,"in,cm",,,,,,
 2026-12-30T04:07:32Z,2026-27,northstar,2026-12-29T15:52:00Z,"Updated December 29, 2026 at 7:52 AM PST",55.0,139.0,121.0,307.0,0.0,0.0,3.0,7.0,3.0,7.0,29.0,73.0,Variable,true,51,"in,cm",,,,,,
 2026-12-30T05:07:19Z,2026-27,mount-sunapee,2026-12-29T16:36:00Z,"Updated December 29, 2026 at 11:36 AM EST",12.0,30.0,12.0,30.0,0.0,0.0,3.0,7.0,3.0,7.0,3.0,7.0,Early Season,false,87,"in,cm",,,,,,
-2026-12-30T06:07:18Z,2026-27,deer-valley,2026-12-30T05:37:51Z,2026-12-29T22:37:51-0700,26.0,66.0,66.0,168.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,New natural snow,false,,"in,cm",mid,27,32,118,209,62
+2026-12-30T06:07:18Z,2026-27,deer-valley,2026-12-30T17:34:34Z,2026-12-30T10:34:34-0700,26.0,66.0,66.0,168.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,New natural snow,false,,"in,cm",mid,27,32,119,209,63
 2026-12-30T08:07:17Z,2026-27,okemo,2026-12-29T19:39:00Z,"Updated December 29, 2026 at 2:39 PM EST",0.0,0.0,12.0,30.0,0.0,0.0,4.0,10.0,4.0,10.0,4.0,10.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-30T09:07:15Z,2026-27,stowe,2026-12-29T20:17:00Z,"Updated December 29, 2026 at 3:17 PM EST",12.0,30.0,37.0,94.0,0.0,0.0,5.0,12.0,6.0,15.0,8.0,20.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-30T10:07:33Z,2026-27,stowe,2026-12-30T09:43:00Z,"Updated December 30, 2026 at 4:43 AM EST",12.0,30.0,38.0,96.0,1.0,2.0,4.0,10.0,7.0,17.0,9.0,22.0,Snow Groomed,false,85,"in,cm",,,,,,
@@ -2968,3 +2968,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T20:07:14Z,2026-27,okemo,2026-12-30T18:41:00Z,"Updated December 30, 2026 at 1:41 PM EST",0.0,0.0,15.0,38.0,3.0,7.0,3.0,7.0,7.0,17.0,7.0,17.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-30T20:07:14Z,2026-27,stowe,2026-12-30T19:31:00Z,"Updated December 30, 2026 at 2:31 PM EST",12.0,30.0,41.0,104.0,4.0,10.0,7.0,17.0,10.0,25.0,12.0,30.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-30T20:07:14Z,2026-27,stratton,2026-12-30T19:08:38Z,2026-12-30T14:08:38-0500,12.0,30.0,26.0,66.0,1.0,3.0,1.0,3.0,7.0,18.0,8.0,20.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,8,14,32,99,27
+2026-12-30T21:07:15Z,2026-27,stowe,2026-12-30T19:31:00Z,"Updated December 30, 2026 at 2:31 PM EST",12.0,30.0,41.0,104.0,4.0,10.0,4.0,10.0,9.0,22.0,12.0,30.0,Snow Groomed,false,85,"in,cm",,,,,,
+2026-12-30T21:07:15Z,2026-27,stratton,2026-12-30T20:37:42Z,2026-12-30T15:37:42-0500,12.0,30.0,26.0,66.0,0.0,0.0,2.0,5.0,8.0,20.0,9.0,23.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,8,14,32,99,27
