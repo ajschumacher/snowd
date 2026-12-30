@@ -2976,3 +2976,6 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T23:07:17Z,2026-27,kitzsteinhorn,2026-12-30T23:00:00Z,"Dec 31, 2026",76.8,195.0,,,,,,,,,,,,true,,cm,,,,,,
 2026-12-30T23:07:17Z,2026-27,rusutsu,2026-12-30T22:22:00Z,31/12/2026(Thu.) 7:22,25.6,65.0,100.4,255.0,,,5.9,15.0,,,,,Powder Snow,false,,cm,,,,,,
 2026-12-30T23:07:17Z,2026-27,whistler-blackcomb,2026-12-30T22:06:00Z,"Updated December 30, 2026 at 2:06 PM PST",84.0,215.0,165.0,419.0,6.0,17.0,6.0,17.0,16.0,41.0,56.0,143.0,Packed Powder,false,80,"in,cm",,,,,,
+2026-12-30T23:47:02Z,2026-27,hidden-valley-pa,2026-12-30T11:05:00Z,"Updated December 30, 2026 at 6:05 AM EST",8.0,20.0,13.0,33.0,0.0,0.0,1.0,2.0,2.0,5.0,7.0,17.0,Snow Groomed,false,586,"in,cm",,,,,,
+2026-12-30T23:47:02Z,2026-27,schweitzer,2026-12-30T23:11:23Z,2026-12-30T15:11:23-0800,43.0,109.0,99.0,251.0,5.0,13.0,8.0,20.0,8.0,20.0,30.0,76.0,Powder / Packed Powder,false,,"in,cm",base,9,10,91,92,0
+2026-12-30T23:47:02Z,2026-27,seven-springs,2026-12-30T11:04:00Z,"Updated December 30, 2026 at 6:04 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,1.0,2.0,4.0,10.0,6.0,15.0,Snow Groomed,false,585,"in,cm",,,,,,
