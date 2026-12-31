@@ -2979,3 +2979,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T23:47:02Z,2026-27,hidden-valley-pa,2026-12-30T11:05:00Z,"Updated December 30, 2026 at 6:05 AM EST",8.0,20.0,13.0,33.0,0.0,0.0,1.0,2.0,2.0,5.0,7.0,17.0,Snow Groomed,false,586,"in,cm",,,,,,
 2026-12-30T23:47:02Z,2026-27,schweitzer,2026-12-30T23:11:23Z,2026-12-30T15:11:23-0800,43.0,109.0,99.0,251.0,5.0,13.0,8.0,20.0,8.0,20.0,30.0,76.0,Powder / Packed Powder,false,,"in,cm",base,9,10,91,92,0
 2026-12-30T23:47:02Z,2026-27,seven-springs,2026-12-30T11:04:00Z,"Updated December 30, 2026 at 6:04 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,1.0,2.0,4.0,10.0,6.0,15.0,Snow Groomed,false,585,"in,cm",,,,,,
+2026-12-31T00:07:19Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
+2026-12-31T00:07:19Z,2026-27,soelden,,,60.2,153.0,,,,,,,,,,,,true,,cm,,29,31,,,
+2026-12-31T00:07:19Z,2026-27,stevens-pass,2026-12-30T13:38:00Z,"Updated December 30, 2026 at 5:38 AM PST",84.0,213.0,170.0,431.0,0.0,0.0,7.0,17.0,8.0,20.0,37.0,94.0,Early Season,false,44,"in,cm",,,,,,
+2026-12-31T00:07:19Z,2026-27,telluride,,"December 30, 2026 at 5:07pm",33.0,83.8,95.0,241.3,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.6,Packed powder,false,,in,,1,17,90,149,
