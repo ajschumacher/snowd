@@ -2985,3 +2985,5 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-31T00:07:19Z,2026-27,telluride,,"December 30, 2026 at 5:07pm",33.0,83.8,95.0,241.3,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.6,Packed powder,false,,in,,1,17,90,149,
 2026-12-31T01:07:17Z,2026-27,crystal-mountain-wa,2026-12-31T00:31:24Z,2026-12-30T16:31:24-0800,86.0,218.0,170.0,432.0,6.0,15.0,8.0,20.0,10.0,25.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,11,11,84,85,34
 2026-12-31T01:07:17Z,2026-27,jack-frost-big-boulder,2026-12-30T12:44:00Z,"Updated December 30, 2026 at 7:44 AM EST",12.0,30.0,1.0,2.0,0.0,0.0,1.0,2.0,1.0,2.0,1.0,2.0,,false,0,"in,cm",,,,,,
+2026-12-31T02:07:17Z,2026-27,kirkwood,2026-12-30T13:12:00Z,"Updated December 30, 2026 at 5:12 AM PST",71.0,180.0,163.0,414.0,0.0,0.0,20.0,50.0,27.0,68.0,52.0,132.0,Powder,false,52,"in,cm",,,,,,
+2026-12-31T02:07:17Z,2026-27,whistler-blackcomb,2026-12-30T22:06:00Z,"Updated December 30, 2026 at 2:06 PM PST",84.0,215.0,165.0,419.0,0.0,2.0,6.0,17.0,16.0,41.0,56.0,143.0,Packed Powder,false,80,"in,cm",,,,,,
