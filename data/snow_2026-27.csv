@@ -2900,7 +2900,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T04:07:32Z,2026-27,laurel-mountain,2026-12-29T15:57:00Z,"Updated December 29, 2026 at 10:57 AM EST",0.0,0.0,10.0,25.0,0.0,0.0,3.0,7.0,6.0,15.0,6.0,15.0,,false,587,"in,cm",,,,,,
 2026-12-30T04:07:32Z,2026-27,northstar,2026-12-29T15:52:00Z,"Updated December 29, 2026 at 7:52 AM PST",55.0,139.0,121.0,307.0,0.0,0.0,3.0,7.0,3.0,7.0,29.0,73.0,Variable,true,51,"in,cm",,,,,,
 2026-12-30T05:07:19Z,2026-27,mount-sunapee,2026-12-29T16:36:00Z,"Updated December 29, 2026 at 11:36 AM EST",12.0,30.0,12.0,30.0,0.0,0.0,3.0,7.0,3.0,7.0,3.0,7.0,Early Season,false,87,"in,cm",,,,,,
-2026-12-30T06:07:18Z,2026-27,deer-valley,2026-12-30T17:34:34Z,2026-12-30T10:34:34-0700,26.0,66.0,66.0,168.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,New natural snow,false,,"in,cm",mid,27,32,119,209,63
+2026-12-30T06:07:18Z,2026-27,deer-valley,2026-12-30T23:20:53Z,2026-12-30T16:20:53-0700,26.0,66.0,66.0,168.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,New natural snow,false,,"in,cm",mid,27,32,121,209,63
 2026-12-30T08:07:17Z,2026-27,okemo,2026-12-29T19:39:00Z,"Updated December 29, 2026 at 2:39 PM EST",0.0,0.0,12.0,30.0,0.0,0.0,4.0,10.0,4.0,10.0,4.0,10.0,Snow Groomed,false,86,"in,cm",,,,,,
 2026-12-30T09:07:15Z,2026-27,stowe,2026-12-29T20:17:00Z,"Updated December 29, 2026 at 3:17 PM EST",12.0,30.0,37.0,94.0,0.0,0.0,5.0,12.0,6.0,15.0,8.0,20.0,Snow Groomed,false,85,"in,cm",,,,,,
 2026-12-30T10:07:33Z,2026-27,stowe,2026-12-30T09:43:00Z,"Updated December 30, 2026 at 4:43 AM EST",12.0,30.0,38.0,96.0,1.0,2.0,4.0,10.0,7.0,17.0,9.0,22.0,Snow Groomed,false,85,"in,cm",,,,,,
@@ -2977,7 +2977,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-30T23:07:17Z,2026-27,rusutsu,2026-12-30T22:22:00Z,31/12/2026(Thu.) 7:22,25.6,65.0,100.4,255.0,,,5.9,15.0,,,,,Powder Snow,false,,cm,,,,,,
 2026-12-30T23:07:17Z,2026-27,whistler-blackcomb,2026-12-30T22:06:00Z,"Updated December 30, 2026 at 2:06 PM PST",84.0,215.0,165.0,419.0,6.0,17.0,6.0,17.0,16.0,41.0,56.0,143.0,Packed Powder,false,80,"in,cm",,,,,,
 2026-12-30T23:47:02Z,2026-27,hidden-valley-pa,2026-12-30T11:05:00Z,"Updated December 30, 2026 at 6:05 AM EST",8.0,20.0,13.0,33.0,0.0,0.0,1.0,2.0,2.0,5.0,7.0,17.0,Snow Groomed,false,586,"in,cm",,,,,,
-2026-12-30T23:47:02Z,2026-27,schweitzer,2026-12-30T23:11:23Z,2026-12-30T15:11:23-0800,43.0,109.0,99.0,251.0,5.0,13.0,8.0,20.0,8.0,20.0,30.0,76.0,Powder / Packed Powder,false,,"in,cm",base,9,10,91,92,0
+2026-12-30T23:47:02Z,2026-27,schweitzer,2026-12-30T23:11:23Z,2026-12-30T15:11:23-0800,43.0,109.0,99.0,251.0,5.0,13.0,8.0,20.0,8.0,20.0,30.0,76.0,Powder / Packed Powder,false,,"in,cm",base,9,10,91,92,14
 2026-12-30T23:47:02Z,2026-27,seven-springs,2026-12-30T11:04:00Z,"Updated December 30, 2026 at 6:04 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,1.0,2.0,4.0,10.0,6.0,15.0,Snow Groomed,false,585,"in,cm",,,,,,
 2026-12-31T00:07:19Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,,,,,
 2026-12-31T00:07:19Z,2026-27,soelden,,,60.2,153.0,,,,,,,,,,,,true,,cm,,29,31,,,
@@ -2991,3 +2991,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2026-12-31T03:07:18Z,2026-27,northstar,2026-12-30T14:12:00Z,"Updated December 30, 2026 at 6:12 AM PST",55.0,139.0,144.0,365.0,0.0,0.0,23.0,58.0,26.0,66.0,52.0,132.0,Variable,true,51,"in,cm",,,,,,
 2026-12-31T03:07:18Z,2026-27,soelden,,,59.1,150.0,,,,,,,,,,,,true,,cm,,29,31,,,
 2026-12-31T06:51:50Z,2026-27,okemo,2026-12-30T18:41:00Z,"Updated December 30, 2026 at 1:41 PM EST",0.0,0.0,15.0,38.0,0.0,0.0,3.0,7.0,7.0,17.0,7.0,17.0,Snow Groomed,false,86,"in,cm",,,,,,
+2026-12-31T08:07:17Z,2026-27,stowe,2026-12-30T19:31:00Z,"Updated December 30, 2026 at 2:31 PM EST",12.0,30.0,41.0,104.0,0.0,0.0,4.0,10.0,9.0,22.0,12.0,30.0,Snow Groomed,false,85,"in,cm",,,,,,
