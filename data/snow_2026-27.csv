@@ -3091,3 +3091,8 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2027-01-01T11:07:15Z,2026-27,stowe,2027-01-01T10:23:00Z,"Updated January 01, 2027 at 5:23 AM EST",12.0,30.0,42.0,106.0,0.0,0.0,0.0,0.0,3.0,7.0,13.0,33.0,Snow Groomed,false,85,"in,cm",,,,,,
 2027-01-01T11:07:15Z,2026-27,tremblant,2027-01-01T11:01:03Z,2027-01-01T06:01:03-0500,0.0,0.0,22.0,56.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Variable Conditions,false,,"in,cm",mid,11,15,28,103,28
 2027-01-01T11:07:15Z,2026-27,whistler-blackcomb,2026-12-31T22:27:00Z,"Updated December 31, 2026 at 2:27 PM PST",85.0,218.0,169.0,429.0,0.0,0.0,3.0,10.0,10.0,27.0,44.0,114.0,Snow Groomed,false,80,"in,cm",,,,,,
+2027-01-01T11:27:12Z,2026-27,hidden-valley-pa,2027-01-01T11:12:00Z,"Updated January 01, 2027 at 6:12 AM EST",8.0,20.0,13.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,17.0,Snow Groomed,false,586,"in,cm",,,,,,
+2027-01-01T11:27:12Z,2026-27,mount-snow,2027-01-01T11:19:00Z,"Updated January 01, 2027 at 6:19 AM EST",18.0,45.0,12.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,5.0,Snow Groomed,false,0,"in,cm",,,,,,
+2027-01-01T11:27:12Z,2026-27,mount-sunapee,2027-01-01T11:14:00Z,"Updated January 01, 2027 at 6:14 AM EST",12.0,30.0,12.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,7.0,Early Season,false,87,"in,cm",,,,,,
+2027-01-01T11:27:12Z,2026-27,seven-springs,2026-12-31T11:02:00Z,"Updated December 31, 2026 at 6:02 AM EST",0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,15.0,Snow Groomed,false,585,"in,cm",,,,,,
+2027-01-01T11:27:12Z,2026-27,stratton,2027-01-01T11:17:34Z,2027-01-01T06:17:34-0500,12.0,30.0,27.0,69.0,0.0,0.0,0.0,0.0,3.0,8.0,10.0,25.0,Machine Groomed Variable Conditions,false,,"in,cm",mid,9,14,42,99,33
