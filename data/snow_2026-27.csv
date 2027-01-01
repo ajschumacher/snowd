@@ -3071,3 +3071,7 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2027-01-01T00:07:11Z,2026-27,ski-arlberg,,,72.8,185.0,,,,,,,,,,,packed powder,true,,cm,,46,,,,
 2027-01-01T00:07:11Z,2026-27,soelden,,,63.0,160.0,,,,,,,,,,,,true,,cm,,29,31,,,
 2027-01-01T00:07:11Z,2026-27,telluride,,"December 31, 2026 at 5:07pm",32.0,81.3,95.0,241.3,0.0,0.0,0.0,0.0,0.0,0.0,2.0,5.1,Packed powder,false,,in,,1,17,93,149,
+2027-01-01T02:07:13Z,2026-27,heavenly,2026-12-31T14:48:00Z,"Updated December 31, 2026 at 6:48 AM PST",60.0,152.0,146.0,370.0,38.0,96.0,38.0,96.0,52.0,132.0,65.0,165.0,Wet Snow,false,50,"in,cm",,,,,,
+2027-01-01T02:07:13Z,2026-27,kirkwood,2026-12-31T13:23:00Z,"Updated December 31, 2026 at 5:23 AM PST",81.0,205.0,185.0,469.0,0.0,0.0,22.0,55.0,42.0,106.0,74.0,188.0,Powder,false,52,"in,cm",,,,,,
+2027-01-01T02:07:13Z,2026-27,stevens-pass,2026-12-31T23:43:00Z,"Updated December 31, 2026 at 3:43 PM PST",82.0,208.0,173.0,439.0,0.0,0.0,3.0,7.0,10.0,25.0,30.0,76.0,Early Season,false,44,"in,cm",,,,,,
+2027-01-01T02:07:13Z,2026-27,whistler-blackcomb,2026-12-31T22:27:00Z,"Updated December 31, 2026 at 2:27 PM PST",85.0,218.0,169.0,429.0,0.0,1.0,3.0,10.0,10.0,27.0,44.0,114.0,Snow Groomed,false,80,"in,cm",,,,,,
