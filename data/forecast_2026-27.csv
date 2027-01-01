@@ -12194,7 +12194,6 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2027-01-01T02:53:36Z,2026-27,heavenly,2026-12-31,23.0,18.0,-5.0,-8.0,,,,,Snow & Wind,SW,17.76
 2027-01-01T02:53:36Z,2026-27,kirkwood,2026-12-31,25.0,19.0,-4.0,-7.0,,,,,Snow & Wind,SW,11.49
 2027-01-01T02:53:36Z,2026-27,northstar,2026-12-31,30.0,24.0,-1.0,-5.0,,,,,Snow,SSW,5.16
-2027-01-01T09:07:36Z,2026-27,stevens-pass,2027-01-02,27.0,20.0,-3.0,-7.0,0,0-1,0,0-2,Mostly Cloudy,SW,3.51
 2027-01-01T09:07:36Z,2026-27,whistler-blackcomb,2026-12-31,32.0,19.0,0.0,-7.0,0,,1,,Cloudy with clear periods and isolated flurries.,Calm,10.0
 2027-01-01T11:07:15Z,2026-27,whistler-blackcomb,2027-01-02,19.0,19.0,-7.0,-7.0,Nil,,Nil,,A mix of sun and cloud.,Calm,10.0
 2027-01-01T13:07:11Z,2026-27,liberty,2027-01-04,45.0,25.0,7.0,-4.0,0,0,0,0,Clear,NNE,1.76
@@ -12373,3 +12372,4 @@ observed_at,season,resort_id,forecast_date,high_f,low_f,high_c,low_c,snow_day_in
 2027-01-01T19:07:11Z,2026-27,wildcat,2027-01-03,36.0,18.0,2.0,-8.0,0,0,0,0,Clear,NW,2.32
 2027-01-01T19:07:11Z,2026-27,wildcat,2027-01-04,39.0,22.0,3.0,-6.0,0,0,0,0,Clear,SW,2.12
 2027-01-01T19:07:11Z,2026-27,wilmot,2027-01-05,48.0,40.0,9.0,4.0,0,0,0,0,Cloudy,SSW,8.06
+2027-01-01T20:05:19Z,2026-27,stevens-pass,2027-01-02,28.0,20.0,-3.0,-7.0,0,0-1,0,0-2,Mostly Cloudy,SW,3.53
