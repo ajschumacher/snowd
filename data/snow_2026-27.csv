@@ -3158,3 +3158,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2027-01-02T01:07:12Z,2026-27,schweitzer,2027-01-02T00:52:23Z,2027-01-01T16:52:23-0800,47.0,119.0,105.0,267.0,0.0,0.0,1.0,3.0,6.0,15.0,25.0,64.0,"Powder, Machine Groomed",false,,"in,cm",base,10,10,92,92,0
 2027-01-02T01:07:12Z,2026-27,stevens-pass,2027-01-02T00:04:00Z,"Updated January 01, 2027 at 4:04 PM PST",79.0,200.0,173.0,439.0,0.0,0.0,0.0,0.0,3.0,7.0,27.0,68.0,Early Season,false,44,"in,cm",,,,,,
 2027-01-02T01:07:12Z,2026-27,whistler-blackcomb,2027-01-01T22:07:00Z,"Updated January 01, 2027 at 2:07 PM PST",85.0,218.0,173.0,439.0,1.0,3.0,3.0,10.0,7.0,20.0,39.0,99.0,Snow Groomed,false,80,"in,cm",,,,,,
+2027-01-02T02:07:11Z,2026-27,kirkwood,2027-01-01T13:33:00Z,"Updated January 01, 2027 at 5:33 AM PST",88.0,223.0,204.0,518.0,0.0,0.0,19.0,48.0,41.0,104.0,88.0,223.0,Powder,false,52,"in,cm",,,,,,
