@@ -3162,3 +3162,4 @@ observed_at,season,resort_id,report_updated_utc,report_updated_text,base_depth_i
 2027-01-02T03:07:12Z,2026-27,heavenly,2027-01-01T14:55:00Z,"Updated January 01, 2027 at 6:55 AM PST",72.0,182.0,144.0,365.0,0.0,0.0,19.0,48.0,36.0,91.0,62.0,157.0,Wet Snow,false,50,"in,cm",,,,,,
 2027-01-02T03:07:12Z,2026-27,northstar,2027-01-01T14:31:00Z,"Updated January 01, 2027 at 6:31 AM PST",98.0,248.0,181.0,459.0,0.0,0.0,20.0,50.0,37.0,94.0,83.0,210.0,Variable,true,51,"in,cm",,,,,,
 2027-01-02T03:07:12Z,2026-27,soelden,,,64.2,163.0,,,,,,,,,,,,true,,cm,,29,31,,,
+2027-01-02T04:07:10Z,2026-27,soelden,,,66.5,169.0,,,,,,,,,,,,true,,cm,,29,31,,,
